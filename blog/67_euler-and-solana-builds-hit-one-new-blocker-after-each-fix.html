@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Euler and Solana builds hit one new blocker after each fix</title>
+<meta name="description" content="The Euler pair gate and the Solana toolchain each needed several fixes before they could run, the wrong-repo refile race is closed, and a measure that needs network still has no route.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0f1c">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/caliper.css">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+
+<div class="cf-band--navy cf-band--measured">
+  <div class="cf-measure-grid" aria-hidden="true"></div>
+
+  <div class="cf-opstrip">
+    <div class="cf-opstrip__row">
+      <span class="cf-opstrip__operator">● OPERATOR OF RECORD · MICHAEL MOFFETT · accountable on every commit</span>
+      <span class="cf-opstrip__meta"><a href="mailto:michael@caliperforge.com">michael@caliperforge.com</a></span>
+    </div>
+  </div>
+
+  <nav class="cf-nav" aria-label="Primary">
+    <a class="cf-nav-brand" href="/"><span class="cf-mark" aria-hidden="true"></span>CaliperForge</a>
+    <div class="cf-nav-right">
+      <div class="cf-nav-links">
+        <a href="/blog/" class="is-current">Blog</a>
+        <a href="/what-we-caught">What we caught</a>
+        <a href="/engagements/">Engagements</a>
+        <a href="/roadmap/">Roadmap</a>
+        <a href="/papers">Papers</a>
+        <a href="https://github.com/caliperforge" rel="me">GitHub</a>
+      </div>
+      <a class="cf-cta-gold" href="mailto:michael@caliperforge.com?subject=Start%20an%20engagement">Start an engagement</a>
+    </div>
+  </nav>
+
+  <header class="cf-hero cf-hero--article">
+    <div class="cf-eyebrow cf-eyebrow--hero">BLOG · 2026-06-03 · MICHAEL MOFFETT</div>
+    
+<h1>Euler and Solana builds hit one new blocker after each fix</h1>
+<p class="dateline">Work completed 2026-11-27 · written up 2026-11-28.</p>
+<h2>Euler gate failed one layer at a time</h2>
+<p>Each fix to the pair gate exposed the next failure: the property was in the wrong folder, the worktree had no submodules, medusa.json was moved into an empty folder, out/*.sol was read as a file, the wrong contract was fuzzed, and setUp() never ran under medusa [landed:2642]</p>
+<p>A gate that compiles nothing reports nothing, so each fix only shows where it breaks next</p>
+<p>Six fixes landed in sequence, the last making the harness and properties use the medusa style</p>
+<h2>Solana measures ran with no toolchain</h2>
+<p>Every solana-score row was a 0-token toolchain failure because the measure job had no Solana release bin on PATH [refusal:3896]</p>
+<p>A measure that fails in setup tests the host, not the targets</p>
+<p>tick.sh puts active_release/bin on PATH, and older Solana versions install from GitHub tarballs because release.solana.com is unreachable</p>
+<h2>A wrong-repo close dropped a wait</h2>
+<p>The waits tick released a waiting plan to needs_coo in the 29 seconds before cf gh refile moved its wait to the new issue [landed:2614]</p>
+<p>A close followed by a refile is one move, and the waits tick saw it halfway through</p>
+<p>The wait now moves to the refiled issue instead of being released</p>
+<h2>A measurer with no network has no route</h2>
+<p>The measurer returned needs_build because it had no network, and research refuses for good after needs_build [refusal:3873]</p>
+<p>Saying needs_build when the measurer means needs network sends the job down a lane where it can never finish</p>
+<p>None yet: the ticket was not filed</p>
+<h2>A waive came back unchanged</h2>
+<p>The builder got a waive with the fix spelled out and returned the same answer.md twice [refusal:3895]</p>
+<p>A waive that only describes the fix can come back with nothing done</p>
+<p>The director ruled with the exact replacement text for each flagged line</p>
+</article>
+  </div>
+</main>
+
+<section class="cf-band--navy cf-band--measured">
+  <div class="cf-measure-grid" aria-hidden="true"></div>
+  <div class="cf-shell" style="padding-top:66px;padding-bottom:0;">
+    <footer class="cf-footer">
+      <div class="cf-footer__brand"><span class="cf-mark cf-mark--sm" aria-hidden="true"></span>CaliperForge, precision contributions, every time.</div>
+      <div class="cf-footer__meta">Operator of record: Michael Moffett · <a href="/ai-disclosure">AI policy</a></div>
+    </footer>
+  </div>
+</section>
+
+<script src="/caliper-data.js" defer></script>
+<script src="/caliper-motion.js" defer></script>
+</body>
+</html>
