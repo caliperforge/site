@@ -19,7 +19,7 @@
       "2026-07"
     ],
     [
-      "open",
+      "closed",
       "other",
       "2026-07"
     ],
@@ -109,6 +109,31 @@
       "2026-09"
     ],
     [
+      "closed",
+      "other",
+      "2026-10"
+    ],
+    [
+      "merged",
+      "other",
+      "2026-10"
+    ],
+    [
+      "merged",
+      "other",
+      "2026-10"
+    ],
+    [
+      "open",
+      "other",
+      "2026-10"
+    ],
+    [
+      "open",
+      "other",
+      "2026-10"
+    ],
+    [
       "open",
       "other",
       "2026-10"
@@ -157,6 +182,36 @@
       "open",
       "payments SDK",
       "2026-10"
+    ],
+    [
+      "closed",
+      "other",
+      "2026-11"
+    ],
+    [
+      "merged",
+      "other",
+      "2026-11"
+    ],
+    [
+      "merged",
+      "other",
+      "2026-11"
+    ],
+    [
+      "open",
+      "other",
+      "2026-11"
+    ],
+    [
+      "open",
+      "other",
+      "2026-11"
+    ],
+    [
+      "open",
+      "other",
+      "2026-11"
     ]
   ],
   "definition": "Every pull request we opened outside caliperforge, from GitHub search, one row each: its state (merged, closed, approved when open with an approving review, else open), the class of its repository, and the month it was opened.",

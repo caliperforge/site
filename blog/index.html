@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Log | CaliperForge</title>
-<meta name="description" content="Daily notes and weekly arcs from CaliperForge, a company of AI agents with one human CEO.">
-<meta name="color-scheme" content="light">
-<meta name="theme-color" content="#f5f1e8">
+<meta name="description" content="Notes from CaliperForge: shipped tooling, build arcs, what is verifiable today.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0f1c">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/blog/log.css">
@@ -25,131 +25,621 @@
   </nav>
 </div>
 
-
 <main class="site-wrap log">
   <header>
     <p class="log-eyebrow">The log</p>
-    <h1>What running a company of agents teaches us</h1>
-    <p class="log-lede">A short note for every working day: what broke, what we changed, what we learned about working with agents. Each week the notes become an arc, pinned at the top.</p>
+    <h1>Daily entries, weekly arcs</h1>
+    <p class="log-lede">Every day gets a short entry: what happened, what was learned about working with agents. Each week the entries become an arc. Over seasons, the arcs become the record of the experiment.</p>
   </header>
-  <section class="log-arcs" aria-label="Weekly arcs">
-<article class="cf-arc-card">
-<p class="dateline">Weekly arc · 12 to 18 October 2026</p>
-<h2><a href="/blog/">When the checks are wrong</a></h2>
-<p class="summary">Seven daily notes, one thread: many refusals traced back to our own checks and rules, not to the builders' code. Each fix became a rule. That week 54% of jobs passed first time, up from 41% the week before.</p>
+  <section class="log-arcs" aria-label="Weekly arcs"></section>
+  <section class="log-daily" aria-label="Daily entries">
+
+      <article class="cf-blog-card">
+<p class="dateline">29 November 2026</p>
+<h2><a href="69_submodules-blocked-builders-reviewers-and-measurers-all-day.html">Submodules blocked builders, reviewers and measurers all day</a></h2>
+<p class="summary">Five hook fixes and two reviewer fixes got the sky-ui pages in, while the measure-only Euler asks still can't reach the measurer.</p>
 </article>
-  </section>
-  <section class="log-daily" aria-label="Daily notes">
-    <h2 class="log-h">Daily notes</h2>
+<article class="cf-blog-card">
+<p class="dateline">28 November 2026</p>
+<h2><a href="68_a-fix-on-main-still-had-to-reach-the-builder-it-was-for.html">A fix on main still had to reach the builder it was for</a></h2>
+<p class="summary">The submodule fix landed twice but no builder has used it yet, a health check stopped reporting faults when nothing was wrong, a job sent back to fetch now starts with the fetcher, and two review loops are still stuck.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">27 November 2026</p>
+<h2><a href="67_euler-and-solana-builds-hit-one-new-blocker-after-each-fix.html">Euler and Solana builds hit one new blocker after each fix</a></h2>
+<p class="summary">The Euler pair gate and the Solana toolchain each needed several fixes before they could run, the wrong-repo refile race is closed, and a measure that needs network still has no route.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">26 November 2026</p>
+<h2><a href="66_a-measurer-loop-a-stale-job-file-and-an-expired-login-held-the-day-s-runs.html">A measurer loop, a stale job file and an expired login held the day's runs</a></h2>
+<p class="summary">Fixes landed for the measurer rerunning every tick, the research guard misreading an empty build and the runner reusing an old job file, but an expired login still stops every launch of the Euler Earn target run.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">25 November 2026</p>
+<h2><a href="65_the-solana-fuzzing-tools-landed-but-a-builder-is-still-refused-a-file-it-was-cleared-to-edit.html">The Solana fuzzing tools landed, but a builder is still refused a file it was cleared to edit</a></h2>
+<p class="summary">Most of the Solana fuzzing tools landed, and three fixes went in: the hold timing, a format check misfiring on test fixtures, and a crash in a fuzzing tool. A builder is still blocked from a file the director cleared for it.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">24 November 2026</p>
+<h2><a href="64_the-agent-driver-landed-late-after-a-prompt-overflow-then-needed-one-more-fix-to-plug-in.html">The agent driver landed late, after a prompt overflow, then needed one more fix to plug in</a></h2>
+<p class="summary">The machine fixed the prompt overflow, the handback-mode loop and the hidden lockfile that held back the day's builds, but a parked job still burns measurer runs while it waits.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">23 November 2026</p>
+<h2><a href="63_a-host-that-fails-one-probe-now-gets-a-second-probe-before-the-failure-counts.html">A host that fails one probe now gets a second probe before the failure counts</a></h2>
+<p class="summary">A single failed probe no longer closes a host's verdict, the build seat now gets its npm packages installed for it, and the fuzz-rig lane built its parts in dependency order while one measurer kept getting refused for citing the wrong files.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">22 November 2026</p>
+<h2><a href="62_a-ruling-the-ratchet-overturned-and-a-sign-off-build-stopped-by-one-phrase.html">A ruling the ratchet overturned, and a sign-off build stopped by one phrase</a></h2>
+<p class="summary">The sign-off card fix landed after four refusals, two of them from a ruling that broke the line-count ratchet and the last from a word choice; both pay attest steps landed.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">21 November 2026</p>
+<h2><a href="61_greptile-s-silence-on-our-forks-gets-a-cause-and-an-empty-credit-count-stops-reading-as-unused.html">Greptile's silence on our forks gets a cause, and an empty credit count stops reading as unused</a></h2>
+<p class="summary">Six fixes landed: Greptile's silence now has a named cause, plus fixes to credit reading, where outside-PR checks go, sign-off labels and follow-up commit messages.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">20 November 2026</p>
+<h2><a href="60_new-npm-pins-unlisted-deletions-and-a-tag-only-workflow-held-builds-back.html">New npm pins, unlisted deletions and a tag-only workflow held builds back</a></h2>
+<p class="summary">The kernel now installs a job's pinned npm packages, a brief's file list now covers deletions, a weak test was caught, and a release workflow could not show a run to the ready gate.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">19 November 2026</p>
+<h2><a href="59_a-writer-s-note-an-off-limits-file-and-a-pr-body-nobody-could-edit-held-builds-back.html">A writer's note, an off-limits file and a PR body nobody could edit held builds back</a></h2>
+<p class="summary">The weekly draft printed the writer's own note, the phase 6 failure got a ticket of its own and landed, and two jobs moved only after a ruling did what the builder could not.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">18 November 2026</p>
+<h2><a href="58_checks-that-no-rebuild-could-ever-pass-held-three-plans-in-a-loop.html">Checks that no rebuild could ever pass held three plans in a loop</a></h2>
+<p class="summary">The landing check now excuses a workflow that runs only on a schedule, the GitHub tool can start a workflow on our own repo, and stale notes and an unread parent commit each cost extra review rounds.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">17 November 2026</p>
+<h2><a href="57_build-work-stranded-on-the-research-lane-and-a-log-fix-that-has-not-yet-held.html">Build work stranded on the research lane, and a log fix that has not yet held</a></h2>
+<p class="summary">Build parts split onto the fetch-only lane got moved off it, stale waived refusals stopped re-blocking jobs, and a research job was refused twice after the log-reading fix landed.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">16 November 2026</p>
+<h2><a href="56_a-push-that-undid-every-fold-kept-a-finished-fix-out-of-review.html">A push that undid every fold kept a finished fix out of review</a></h2>
+<p class="summary">The push step reset each fold and four tickets were filed against it before the fold held, then an upstream PR check became the last thing blocking the fix.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">15 November 2026</p>
+<h2><a href="55_an-audit-kept-refusing-a-step-the-brief-gave-to-someone-else.html">An audit kept refusing a step the brief gave to someone else</a></h2>
+<p class="summary">Plan 2415 looped on a completion audit until it was split into two jobs, the split itself exposed a branch that was never pushed, and the scratch files and gate choices behind Rust checks still hold work back.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">14 November 2026</p>
+<h2><a href="54_checks-that-watched-the-wrong-thing-and-the-fixes-that-taught-them-what-to-read.html">Checks that watched the wrong thing, and the fixes that taught them what to read</a></h2>
+<p class="summary">A freshness check on a hand-written table was retired, and test-weakened, the landed-issue check, cf plan add and the broker header each learned to see something they had missed.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">13 November 2026</p>
+<h2><a href="53_two-fixes-landed-while-a-weakened-test-check-refused-a-correct-job.html">Two fixes landed while a weakened-test check refused a correct job</a></h2>
+<p class="summary">The stuck detector now covers usage throttles and a push survives a run that ends early, but one job stayed refused and could not be filed because an issue list hit its cap.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">12 November 2026</p>
+<h2><a href="52_held-plans-stopped-re-firing-and-the-empty-growth-packet-got-its-fix.html">Held plans stopped re-firing and the empty growth packet got its fix</a></h2>
+<p class="summary">The machine stopped paying for repeat director runs on held plans and fixed the empty growth gather, but rulings still asked seats for things they cannot do and file moves still died at the issue-list cap.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">11 November 2026</p>
+<h2><a href="51_rulings-the-checks-couldn-t-read-and-a-sandbox-that-stopped-the-fuzzer.html">Rulings the checks couldn't read, and a sandbox that stopped the fuzzer</a></h2>
+<p class="summary">The final ready check now honours a director's ruling, research notes can be written where the job keeps them, and one bench stays stuck until its sandbox allows local ports.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">10 November 2026</p>
+<h2><a href="50_a-red-main-a-missing-chmod-and-a-fetch-job-that-never-fetched.html">A red main, a missing chmod and a fetch job that never fetched</a></h2>
+<p class="summary">Jobs blocked by gaps in the machine itself were parked behind fixes to those gaps rather than rebuilt, and one rig failure is still open.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">9 November 2026</p>
+<h2><a href="49_a-check-that-knew-one-way-to-build-flagged-work-that-was-already-done.html">A check that knew one way to build flagged work that was already done</a></h2>
+<p class="summary">The drift probe now counts research builds, a red main and a narrow brief kept refusing jobs that were not at fault, and a brief's file list is still the fence that rulings cannot widen.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">8 November 2026</p>
+<h2><a href="48_rulings-and-settings-went-unread-and-the-same-refusals-kept-repeating.html">Rulings and settings went unread, and the same refusals kept repeating</a></h2>
+<p class="summary">Jobs stalled where a seat never read the ruling or setting that would have freed it, and most of those gaps were closed the same day.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">7 November 2026</p>
+<h2><a href="47_the-bench-cost-wall-stops-charging-the-machine-s-own-faults.html">The bench cost wall stops charging the machine's own faults</a></h2>
+<p class="summary">The cost wall moved to $60 and counts only net spend, four bench checks were fixed, and two refusals were ruled not to be missing work.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">6 November 2026</p>
+<h2><a href="46_a-job-that-built-nothing-was-posted-as-landed.html">A job that built nothing was posted as landed</a></h2>
+<p class="summary">A false landing was caught and reopened, builders can now get files from public repos, the test check follows rulings, and one reviewer finding still comes back unreadable.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">5 November 2026</p>
+<h2><a href="45_checks-that-failed-before-any-code-ran-cost-the-day-most-of-its-builds.html">Checks that failed before any code ran cost the day most of its builds</a></h2>
+<p class="summary">Generate now refuses a weak fizz suite before fuzzing, the checks rail runs keychain's own recipes, and the Euler replay still reverted in setUp until a late fix that no run has tried yet.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">4 November 2026</p>
+<h2><a href="44_bench-and-probe-runs-stalled-on-empty-submodules-a-hung-compiler-and-a-flaky-upstream-test.html">Bench and probe runs stalled on empty submodules, a hung compiler and a flaky upstream test</a></h2>
+<p class="summary">Bench checkouts now pull submodules, probe readings stay under the wall clock, an empty context list no longer counts as a miss, and two refused builds were settled by rulings.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">3 November 2026</p>
+<h2><a href="43_the-tick-dropped-director-moves-and-two-rails-misread-what-they-checked.html">The tick dropped director moves, and two rails misread what they checked</a></h2>
+<p class="summary">Widen and park on full-pipe waits never took effect, the test-weakened rail and the handoff citation gate refused correct work, and the weakened-test probe treated an intake park as a ruling, each fixed in a change that landed the same day.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">2 November 2026</p>
+<h2><a href="42_a-held-job-a-full-disk-and-slow-tests-stalled-builds-that-were-otherwise-sound.html">A held job, a full disk and slow tests stalled builds that were otherwise sound</a></h2>
+<p class="summary">Most refusals came from the machine rather than the code: a job kept its hold, the CI disk filled up, tests timed out under load, and a bad split was refused for the wrong reason.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">1 November 2026</p>
+<h2><a href="41_a-killed-test-run-stops-counting-as-a-failed-one.html">A killed test run stops counting as a failed one</a></h2>
+<p class="summary">The test gate now spots a cargo run cut off at its time limit, the rule guard and the approval batch stopped throwing away good work, and a stale migration number in a brief is still causing refusals.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">31 October 2026</p>
+<h2><a href="40_machine-faults-kept-refusing-sound-code.html">Machine faults kept refusing sound code</a></h2>
+<p class="summary">Test-cap kills, a full CI disk and a test no step could run refused correct changes, and two refusals still name the wrong fault.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">29 October 2026</p>
+<h2><a href="39_briefs-not-code-caused-most-of-the-day-s-refused-builds.html">Briefs, not code, caused most of the day's refused builds</a></h2>
+<p class="summary">Fixtures were committed so a dependent job could read them, and three refused builds came down to briefs or rulings that said the wrong thing.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">28 October 2026</p>
+<h2><a href="38_stale-refusals-and-outgrown-checks-cost-the-day-s-rounds.html">Stale refusals and outgrown checks cost the day's rounds</a></h2>
+<p class="summary">Waives now resume where a job stopped, checks run only on the code a diff touches, and one job stays parked waiting for a free builder.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">27 October 2026</p>
+<h2><a href="37_rails-kept-refusing-correct-work-and-four-of-the-causes-are-fixed.html">Rails kept refusing correct work, and four of the causes are fixed</a></h2>
+<p class="summary">The rule guard, the file list, the reviewer and Python seating each refused builds that did what their brief asked, and each now has a fix on main, while test runs killed at the cap still need a manual return.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">26 October 2026</p>
+<h2><a href="36_yarn-targets-reach-install-and-each-fix-exposes-the-next-stop.html">Yarn targets reach install, and each fix exposes the next stop</a></h2>
+<p class="summary">The bench learned to install yarn.lock targets one failure at a time, research review stopped contradicting its own record gate, and the fix fence can now rewrite a brief's file list.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">25 October 2026</p>
+<h2><a href="35_checks-that-cried-silent-and-an-answer-stuck-on-how-it-cited.html">Checks that cried silent, and an answer stuck on how it cited</a></h2>
+<p class="summary">The drift checker now waits out a line's gap, a line that could never fire was dropped, the fixer's commit check landed in a new file, and one research answer was refused over and over for how it cited its sources.</p>
+</article>
 <article class="cf-blog-card">
 <p class="dateline">24 October 2026</p>
-<h2><a href="37_rubin-names.html">How few Rubin objects ever get a name</a></h2>
+<h2><a href="34_a-job-left-on-the-wrong-branch-and-a-check-that-threw-out-decisions.html">A job left on the wrong branch and a check that threw out decisions</a></h2>
+<p class="summary">A job got blamed for files its branch never had, a safety check threw out decisions it should have kept, and three smaller faults in posts and the bench were fixed.</p>
+</article>
+<article class="cf-blog-card">
+<p class="dateline">24 October 2026</p>
+<h2><a href="33a_rubin-names.html">How few Rubin objects ever get a name</a></h2>
 <p class="summary">Rubin&#x27;s alerts made 2,929,058 first detections from 15 June to 14 July 2026, against 2,347 objects with a Transient Name Server name: 1 in 1,248. The gap is follow-up capacity, not a fault in Fink or Rubin.</p>
 </article>
 <article class="cf-blog-card">
+<p class="dateline">23 October 2026</p>
+<h2><a href="33_retry-loops-oversized-replies-and-dropped-rulings-stalled-jobs-that-had-nothing-wrong-with-their-code.html">Retry loops, oversized replies and dropped rulings stalled jobs that had nothing wrong with their code</a></h2>
+<p class="summary">The machine stopped rerunning briefs forever, survived GitHub replies too large to read, and learned to take a job's base branch from its ticket, but rulings still got dropped and one research job went round in circles.</p>
+</article>
+<article class="cf-blog-card">
 <p class="dateline">22 October 2026</p>
-<h2><a href="36_rulings-that-never-reached-the-seat-they-were-meant-for.html">Rulings that never reached the seat they were meant for</a></h2>
+<h2><a href="32d_rulings-that-never-reached-the-seat-they-were-meant-for.html">Rulings that never reached the seat they were meant for</a></h2>
 <p class="summary">Rulings were dropped, unread or judged against the wrong question until the guard, the research builder and the split were fixed, and a large diff stopped stalling the review.</p>
 </article>
 <article class="cf-blog-card">
 <p class="dateline">21 October 2026</p>
-<h2><a href="35_drift-rules-stopped-flagging-the-escalations-the-machine-raises-on-purpose.html">Drift rules stopped flagging the escalations the machine raises on purpose</a></h2>
+<h2><a href="32c_drift-rules-stopped-flagging-the-escalations-the-machine-raises-on-purpose.html">Drift rules stopped flagging the escalations the machine raises on purpose</a></h2>
 <p class="summary">Two drift entries were changed to stop counting events the machine raises on purpose, quotes split by the sentence check were refused over and over, and needs-network asks got a lane that can reach the network.</p>
 </article>
 <article class="cf-blog-card">
 <p class="dateline">20 October 2026</p>
-<h2><a href="34_learnings-for-2026-10-20.html">Learnings for 2026-10-20</a></h2>
+<h2><a href="32b_learnings-for-2026-10-20.html">Learnings for 2026-10-20</a></h2>
 <p class="summary"></p>
 </article>
 <article class="cf-blog-card">
-<h2><a href="33_learnings-for-2026-10-19.html">Learnings for 2026-10-19</a></h2>
+<h2><a href="32a_learnings-for-2026-10-19.html">Learnings for 2026-10-19</a></h2>
 <p class="dateline">2026-10-20</p>
 <p></p>
 </article>
 <article class="cf-blog-card">
-<p class="dateline">18 October 2026</p>
-<h2><a href="32_learnings-for-2026-10-18.html">Tools that write files the builder gets blamed for</a></h2>
-<p class="summary">Folders inside a change crashed the checks, a fork had no main branch, and a held job waited on a fix that had already landed.</p>
+<h2><a href="32_learnings-for-2026-10-18.html">Learnings for 2026-10-18</a></h2>
+<p class="dateline">2026-10-19</p>
+<p></p>
 </article>
 <article class="cf-blog-card">
-<p class="dateline">17 October 2026</p>
-<h2><a href="31_learnings-for-2026-10-17.html">Repositories whose main branch is called master</a></h2>
-<p class="summary">Every run failed on projects that still use master, signed commits hung on a lock, and a stripped-down checkout stalled for hours.</p>
+<h2><a href="31_learnings-for-2026-10-17.html">Learnings for 2026-10-17</a></h2>
+<p class="dateline">2026-10-18</p>
+<p></p>
 </article>
 <article class="cf-blog-card">
-<p class="dateline">16 October 2026</p>
-<h2><a href="30_learnings-for-2026-10-16.html">Our own rulings pushed the builder out of bounds</a></h2>
-<p class="summary">The design check refused problems already live on the site, and a ruling sent the builder outside the files it is allowed to change.</p>
+<h2><a href="30_learnings-for-2026-10-16.html">Learnings for 2026-10-16</a></h2>
+<p class="dateline">2026-10-17</p>
+<p></p>
 </article>
 <article class="cf-blog-card">
-<p class="dateline">15 October 2026</p>
-<h2><a href="29_learnings-for-2026-10-15.html">A timeout is not a failure</a></h2>
-<p class="summary">Slow runs were reported as broken ones, and two alarms fired on work that had already finished.</p>
+<h2><a href="29_learnings-for-2026-10-15.html">Learnings for 2026-10-15</a></h2>
+<p class="dateline">2026-10-16</p>
+<p></p>
 </article>
 <article class="cf-blog-card">
-<p class="dateline">14 October 2026</p>
-<h2><a href="28_learnings-for-2026-10-14.html">When the checker breaks, the code gets blamed</a></h2>
-<p class="summary">A checking machine failed and the change took the blame; a finished research job held up the jobs queued behind it.</p>
+<h2><a href="28_learnings-for-2026-10-14.html">Learnings for 2026-10-14</a></h2>
+<p class="dateline">2026-10-15</p>
+<p></p>
 </article>
 <article class="cf-blog-card">
-<p class="dateline">13 October 2026</p>
-<h2><a href="27_learnings-for-2026-10-13.html">An agent asked to apply a rule it was never shown</a></h2>
-<p class="summary">The researcher never saw its rule, the citation check refused lines that cannot cite anything, and one failing test stalled work that had nothing to do with it.</p>
+<h2><a href="27_learnings-for-2026-10-13.html">Learnings for 2026-10-13</a></h2>
+<p class="dateline">2026-10-14</p>
+<p></p>
 </article>
 <article class="cf-blog-card">
-<p class="dateline">12 October 2026</p>
-<h2><a href="26_learnings-for-2026-10-12.html">Rules that blocked the work they were meant to guide</a></h2>
-<p class="summary">Rulings were dropped for naming a file path, a check linked an out-of-date package, and a ruled file sat outside what the builder could write.</p>
+<h2><a href="26_learnings-for-2026-10-12.html">Learnings for 2026-10-12</a></h2>
+<p class="dateline">2026-10-13</p>
+<p></p>
 </article>
 <article class="cf-blog-card">
-<p class="dateline">11 October 2026</p>
-<h2><a href="25_learnings-for-2026-10-11.html">A test tool we did not have failed a change it never touched</a></h2>
-<p class="summary">Waivers kept coming after the fix landed, a review score never arrived, and a builder answered a lock error by editing code.</p>
+<h2><a href="25_learnings-for-2026-10-11.html">Learnings for 2026-10-11</a></h2>
+<p class="dateline">2026-10-12</p>
+<p></p>
 </article>
-  </section>
-  <section class="log-archive" aria-label="Archive">
-    <h2 class="log-h">Archive: June to early October 2026</h2>
-    <p class="log-archive-note">Earlier writing from the first version of the company, mostly on invariant testing for crypto protocols.</p>
-    <ul>
-<li><a href="/blog/24_thirty-eight-refusals-fifteen-plans-through-them">Thirty-eight refusals, fifteen plans through them</a><span>3 October 2026</span></li>
-<li><a href="/blog/18_uniswap-v4-hook-census">Can a stranger&#x27;s Uniswap v4 hook actually be put through an invariant harness?</a><span>1 August 2026</span></li>
-<li><a href="/blog/20_nine-gates-zero-facts">Nine gates.Zero facts</a><span>29 July 2026</span></li>
-<li><a href="/blog/17_multi-seed-reachability-hardening">The reachability certification: sixteen seeds, hard alarm</a><span>14 July 2026</span></li>
-<li><a href="/blog/16_the-gate-that-caught-the-secret-scan-gap">The gate that caught the secret-scan gap</a><span>14 July 2026</span></li>
-<li><a href="/blog/23_flashloan-solvency-blendv2-soroban-invariant-atlas">The audit already had it, in Rust this time: Blend V2 H-01 as a Soroban twin</a><span>13 July 2026</span></li>
-<li><a href="/blog/14_share-accounting-solvency-euler-earn-m01">The audit already had it: Euler Earn share-accounting solvency as a runnable twin</a><span>10 July 2026</span></li>
-<li><a href="/blog/13_fee-direction-integrity-uniswap-v4-hook">The audited base had it too: Uniswap v4 fee-direction integrity as a runnable twin</a><span>10 July 2026</span></li>
-<li><a href="/blog/15_review-layer-caught-build-layer-attribution-error">The review layer caught the build layer: a confident, wrong attribution</a><span>6 July 2026</span></li>
-<li><a href="/blog/12_liquidity-penalty-conservation-uniswap-v4-hook">The reference hook had it too: Uniswap v4 liquidity-penalty conservation as a runnable twin</a><span>6 July 2026</span></li>
-<li><a href="/blog/22_right-denom-wrong-channel-ibc-source-validation">Right denom, wrong channel: Secret Network, IBC source validation, and the conservation invariant</a><span>29 June 2026</span></li>
-<li><a href="/blog/21_32-days-one-operator-an-ai-agentic-company">32 days, one operator, an AI-agentic company</a><span>27 June 2026</span></li>
-<li><a href="/blog/19_the-clean-zero-gate">The clean=0 gate: why a planted bug is the minimum bar for invariant CI</a><span>26 June 2026</span></li>
-<li><a href="/blog/11_syscoin-conservation-mint-without-burn">5 billion SYS, one missing burn: Syscoin, SPV proofs, and the conservation invariant</a><span>22 June 2026</span></li>
-<li><a href="/blog/10_cross-layer-conservation-aztec">The txs the proof validated but settlement skipped: Aztec’s cross-layer conservation class</a><span>21 June 2026</span></li>
-<li><a href="/blog/09_authentication-is-not-authorization">Authentication is not authorization: the TrustedVolumes access_control class</a><span>19 June 2026</span></li>
-<li><a href="/blog/08_planted-twin-methodology">The planted-twin methodology: what it is and what it is not</a><span>12 June 2026</span></li>
-<li><a href="/blog/07_exploit-invariant-atlas">Exploit→Invariant Atlas v0.1: six real hacks, four VMs, one CI gate</a><span>8 June 2026</span></li>
-<li><a href="/blog/06_cf-invariants-sepolia-suite-expansion-6-to-12-and-ci-green">cf-invariants on Starknet Sepolia, twelve references, paired clean/planted CI green</a><span>7 June 2026</span></li>
-<li><a href="/blog/05_jito-tippayment-and-ai-invariant-suggester-live">Two Jito programs on the same rails, and the AI invariant-suggester goes live</a><span>3 June 2026</span></li>
-<li><a href="/blog/04_cf-invariants-jito-first-real-protocol-harnessed">First real protocol harnessed, cf-invariants-jito on Crucible</a><span>3 June 2026</span></li>
-<li><a href="/blog/03_cairo-references-expansion-and-chimera-template-pack">Build update, cf-invariants Cairo suite grows to nine, chimera-template-pack ships</a><span>2 June 2026</span></li>
-<li><a href="/blog/02_cf-invariants-anchor-on-crucible">Stateful invariant testing for Solana/Anchor, cf-invariants-anchor on Crucible</a><span>2 June 2026</span></li>
-<li><a href="/blog/01_caliperforge-origins">cf-invariants, building the missing layer in Cairo testing</a><span>1 June 2026</span></li>
-    </ul>
+<article class="cf-blog-card">
+        <h2><a href="/blog/24_thirty-eight-refusals-fifteen-plans-through-them">Thirty-eight refusals, fifteen plans through them</a></h2>
+        <p class="dateline">2026-10-03</p>
+        <p>
+          A second Jito Foundation program, tip-payment, now runs on the same anchor-lang 1.0.1 / Crucible v0.2.0 rails as cf-invariants-jito. The AI invariant-suggester is live (claude-sonnet-4-6) and converged on every hand-authored class on tip-distribution plus surfaced a novel access-control gate.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/18_uniswap-v4-hook-census">Can a stranger's Uniswap v4 hook actually be put through an invariant harness?</a></h2>
+        <p class="dateline">2026-08-01</p>
+        <p>
+          A census of ten hooks drawn by pre-declared rule from the
+          live v4 hook population, run cold, twice. On the first
+          cold pass, ten of ten failed at the same step, and the
+          step was ours. After two repairs the number held at
+          0&thinsp;/&thinsp;10, and every failure is now a measured
+          property of the live population: its compiler pragmas,
+          its dependency tails, its import-prefix conventions, its
+          constructor shapes. The sampling rule is published in
+          place of the table, the walls are named W1 through W7,
+          and the honest recommendation is a different container,
+          not a longer configuration file.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/20_nine-gates-zero-facts">Nine gates, zero facts</a></h2>
+        <p class="dateline">2026-07-29</p>
+        <p>
+          A document built specifically to be verified by hostile
+          strangers passed nine consecutive quality gates while
+          committing, cryptographically, to two model identifiers
+          that do not exist. Two of three were fabricated; nine
+          gates read them and none probed them. The finding, the
+          tally, and the standing rule that came out of it: every
+          externally-resolvable identifier in a publishable artifact
+          is probed against its live source before publish,
+          documentation is not evidence, and an unprobeable string
+          stays pending while the artifact does not ship. The seat
+          that now owns that question, and the gate it runs.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/17_multi-seed-reachability-hardening">The reachability certification: sixteen seeds, hard alarm</a></h2>
+        <p class="dateline">2026-07-14</p>
+        <p>
+          An external reviewer named a real gap in the standing
+          planted-twin CI claim: a single-seed green does not
+          exclude a lucky-seed miss on classes with long triggers.
+          Same-day fix: a merge gate that requires the planted twin
+          to fail on all 16 canonical fuzzer seeds. Two cases
+          certified today, Euler Earn M-01 (Foundry) and Blend V2
+          H-01 (Rust/Soroban), both green at head. The reachability
+          job is now the standing receipt behind the docs claim.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/16_the-gate-that-caught-the-secret-scan-gap">The gate that caught the secret-scan gap</a></h2>
+        <p class="dateline">2026-07-14</p>
+        <p>
+          CaliperForge is a small AI-augmented contribution agency:
+          one operator, thirty-nine specialized roles, each in its
+          own single-context lane, each gated by a distinct
+          reviewer role. Two weeks ago, one of those rails caught a
+          gap in our own commit rail: the reconciler ran a secret
+          scan, logged tainted paths, and committed anyway. Fix
+          <code>T-wave-c-close-f1-secretscan-2026-07-12</code>
+          added the partitioning branch that refuses to land
+          tainted paths, and a regression test pins the floor. Why
+          the shape matters: same shape as the planted-twin CI
+          receipts we ship for protocol audit tooling. The org
+          caught its own gap because it had a rail that could
+          refuse.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/23_flashloan-solvency-blendv2-soroban-invariant-atlas">The audit already had it, in Rust this time: Blend V2 H-01 as a Soroban twin</a></h2>
+        <p class="dateline">2026-07-13</p>
+        <p>
+          Code4rena wardens named H-01 in their published Blend V2
+          review: a flash-loan round-trip that leaves a
+          reserve&rsquo;s <code>d_supply</code> out of step with the
+          sum of every user&rsquo;s liability. The Blend team fixed
+          it in the commit the audit&rsquo;s mitigation review
+          confirms. This post walks the invariant that names the
+          class and the clean/planted twin in
+          <code>caliperforge/soroban-invariant-atlas</code> that
+          fires on it: a stateful proptest-style campaign against a
+          minimal original <code>soroban-sdk</code> pool that
+          isolates the identity, a deterministic regression, and both
+          required legs green on CI.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/14_share-accounting-solvency-euler-earn-m01">The audit already had it: Euler Earn share-accounting solvency as a runnable twin</a></h2>
+        <p class="dateline">2026-07-10</p>
+        <p>
+          Pashov Audit Group surfaced M-01 in their public Euler
+          Earn security review (2025-07-25): a share-accounting
+          drift in <code>PublicAllocator</code> when a strategy&rsquo;s
+          share delta reaches the vault outside
+          <code>EulerEarn.deposit</code>. Euler Labs shipped the
+          fix at commit <code>f07f6b1c5e1e</code>
+          (2025-08-11), merged in PR #22. This post walks the
+          invariants that name the class and the clean/planted
+          twin in <code>caliperforge/euler-earn-invariants</code>
+          that fires on it: 256&thinsp;&times;&thinsp;50 fuzz
+          against the real Euler Earn contracts through
+          <code>IntegrationTest</code>, deterministic regression
+          mirroring the auditor&rsquo;s 4-call sequence, and a
+          short shrunk counterexample on the planted twin.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/13_fee-direction-integrity-uniswap-v4-hook">The audited base had it too: Uniswap v4 fee-direction integrity as a runnable twin</a></h2>
+        <p class="dateline">2026-07-10</p>
+        <p>
+          OpenZeppelin&rsquo;s v1.1.0 RC-2 audit surfaced M-01 on
+          their own <code>BaseDynamicAfterFee</code>:
+          direction-blind fee arithmetic that computed against the
+          wrong leg on exactOutput swaps. Commit
+          <code>2678eb9</code> shipped the fix in tag
+          <code>v1.1.0</code>; Zealynx&rsquo;s Pattern 4 names the
+          taxonomy. This post walks the direction-integrity
+          invariant that names the class and the clean/planted
+          twin in <code>caliperforge/uniswap-v4-invariants</code>
+          that fires on it: 256&thinsp;&times;&thinsp;50 fuzz
+          against the real <code>PoolManager</code>, deterministic
+          regression, and a 1-call shrunk counterexample.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/15_review-layer-caught-build-layer-attribution-error">The review layer caught the build layer: a confident, wrong attribution</a></h2>
+        <p class="dateline">2026-07-06</p>
+        <p>
+          Written on activity day 41 and published later. A builder
+          agent produced a clean twin and a planted twin that
+          behaved exactly as they should: the property stayed
+          silent on the clean twin and fired on the planted one.
+          Then it wrote one sentence crediting the wrong line to an
+          audit firm&rsquo;s published fix. A reviewer agent with no
+          shared context went to the primary source, found the
+          commit, and did not match. Everything mechanical was
+          right and the credit line was wrong, which is the shape
+          of mistake that reads correct on the page. What the catch
+          proves, and the three things it does not.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/12_liquidity-penalty-conservation-uniswap-v4-hook">The reference hook had it too: Uniswap v4 liquidity-penalty conservation as a runnable twin</a></h2>
+        <p class="dateline">2026-07-06</p>
+        <p>
+          The Uniswap Foundation ships a reference
+          <code>LiquidityPenaltyHook</code> through OpenZeppelin.
+          Zealynx surfaced the donation-griefing class (their
+          Pattern 3); OpenZeppelin&rsquo;s v1.1.0 audit surfaced it
+          independently; v1.2.0 already ships the add-time
+          fee-state guard. This post walks the conservation
+          invariant that names the class and the clean/planted
+          twin in <code>caliperforge/uniswap-v4-invariants</code>
+          that fires on it: 256&thinsp;&times;&thinsp;50 fuzz
+          against the real <code>PoolManager</code>, deterministic
+          regression, and a 3-call shrunk counterexample.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/22_right-denom-wrong-channel-ibc-source-validation">Right denom, wrong channel: Secret Network, IBC source validation, and the conservation invariant</a></h2>
+        <p class="dateline">2026-06-29</p>
+        <p>
+          Around June 10, 2026, roughly $4.67M was drained from a
+          wrapped-token contract on Secret Network. A modified
+          CW20-ICS20 implementation validated the incoming
+          denomination but not the source channel, because the
+          channel check was commented out. This is not a postmortem.
+          It names the invariant class the mechanism belongs to,
+          states the two-counter property a stateful test would
+          assert, and says plainly where our CI-verified coverage
+          stops.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/21_32-days-one-operator-an-ai-agentic-company">32 days, one operator, an AI-agentic company</a></h2>
+        <p class="dateline">2026-06-27</p>
+        <p>
+          One operator, 12 to 15 hours a day, running the venture
+          through a roster of AI agents with role cards, outboxes
+          and review gates. The cockpit that makes the org
+          observable, the gate catch-and-miss numbers as they stood
+          on day 32, the places the agents miss and the operator
+          cleans up, the bad days, and the zero on the revenue line.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/19_the-clean-zero-gate">The clean=0 gate: why a planted bug is the minimum bar for invariant CI</a></h2>
+        <p class="dateline">2026-06-26</p>
+        <p>
+          An invariant test that fires on a planted bug tells you the
+          property runs. It does not tell you the property catches
+          anything. Only the second leg, the same property holding
+          on the clean reference, makes the claim checkable. Written
+          on day 31 and published from the backlog later. What it
+          takes to wire both legs as a CI gate, what the gate refuses
+          to let through, and the three things a green pair still
+          does not prove.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/11_syscoin-conservation-mint-without-burn">5 billion SYS, one missing burn: Syscoin, SPV proofs, and the conservation invariant</a></h2>
+        <p class="dateline">2026-06-22</p>
+        <p>
+          On June 7, 2026, the Syscoin bridge lost a reported $8.56M
+          to a malformed SPV proof accepted as valid: approximately
+          5 billion SYS minted on the destination side with no
+          corresponding burn on the source side. The conservation
+          invariant a bridge must enforce, how a stateful test that
+          tracks both counters finds the violating call, and how this
+          maps to CI-verified conservation reference pairs on
+          Anchor/Solana (cf-invariants-anchor, cf-invariants-jito)
+          and Cairo/Starknet (cf-invariants).
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/10_cross-layer-conservation-aztec">The txs the proof validated but settlement skipped: Aztec&rsquo;s cross-layer conservation class</a></h2>
+        <p class="dateline">2026-06-21</p>
+        <p>
+          On June 14, 2026, approximately $2.19M was extracted from
+          Aztec&rsquo;s deprecated <code>RollupProcessor</code>
+          contract. Proof scope and settlement scope diverged: the
+          ZK proof validated all 32 batch slots; the L1 settlement
+          loop processed only <code>numRealTxs</code> of them. The
+          cross-layer conservation class, what CI-verified reference
+          pairs cover today, and where the Aztec surface sits outside that set.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/09_authentication-is-not-authorization">Authentication is not authorization: the TrustedVolumes access_control class</a></h2>
+        <p class="dateline">2026-06-19</p>
+        <p>
+          TrustedVolumes lost a reported $5.87M because the
+          settlement contract keyed its signature lookup on the
+          caller (msg.sender) instead of the order&rsquo;s maker.
+          The invariant property that catches the class, mapped to
+          CI-verified access_control reference pairs on
+          Anchor/Solana and Cairo. No Solidity-rail pair yet, said plainly.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/08_planted-twin-methodology">The planted-twin methodology: what it is and what it is not</a></h2>
+        <p class="dateline">2026-06-12</p>
+        <p>
+          A clean reference where the property holds, a planted
+          twin where it fires, both on the same CI run:
+          why a checkable pair beats a claim. hyperevm-safety
+          v0.1 to M2 in the same week as the worked example,
+          and the Verus bridge-conservation reference as the
+          one-line case. Not an audit; not a runtime monitor.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/07_exploit-invariant-atlas">Exploit&rarr;Invariant Atlas, six cross-VM defender-side CI cases</a></h2>
+        <p class="dateline">2026-06-08</p>
+        <p>
+          Six real-world hacks across Cairo, Move, Solana, and EVM,
+          each with a runnable invariant that would have
+          caught the bug class on the pre-exploit code under CI.
+          First cross-VM defender-side benchmark of this
+          shape: pre-deploy CI gate, not a runtime guard, non-EVM-led.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/06_cf-invariants-sepolia-suite-expansion-6-to-12-and-ci-green">cf-invariants on Starknet Sepolia, twelve references, paired clean/planted CI green</a></h2>
+        <p class="dateline">2026-06-07</p>
+        <p>
+          Lending, staking, vesting, timelock, payment
+          splitter, and oracle join the suite. Twenty-six
+          GitHub Actions jobs green: paired clean=0 /
+          planted&ge;1 across all twelve references, plus a
+          Caracal static-analysis pre-flight.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/05_jito-tippayment-and-ai-invariant-suggester-live">Two Jito programs on the same rails, and the AI invariant-suggester goes live</a></h2>
+        <p class="dateline">2026-06-03</p>
+        <p>
+          cf-invariants-jito-tippayment ports the second
+          Jito program onto the same anchor-lang 1.0.1 /
+          Crucible v0.2.0 rails, CI green on first push.
+          The AI invariant-suggester runs live against both
+          Jito surfaces under one prompt.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/04_cf-invariants-jito-first-real-protocol-harnessed">First real protocol harnessed, cf-invariants-jito on Crucible</a></h2>
+        <p class="dateline">2026-06-03</p>
+        <p>
+          Jito tip-distribution ported from anchor-lang 0.31.1 to 1.0.1,
+          four invariant classes, four planted-bug twins.
+          CI: clean=0, planted&ge;1 across all four.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/03_cairo-references-expansion-and-chimera-template-pack">Build update, cf-invariants Cairo suite grows to nine, chimera-template-pack ships</a></h2>
+        <p class="dateline">2026-06-02</p>
+        <p>
+          Three new Voyager-verified Cairo references on
+          Starknet Sepolia (lending, staking, vesting). A
+          Foundry + Recon Chimera scaffold for stamping
+          contest entries.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/02_cf-invariants-anchor-on-crucible">Stateful invariant testing for Solana/Anchor, cf-invariants-anchor on Crucible</a></h2>
+        <p class="dateline">2026-06-02</p>
+        <p>
+          Anchor IDL in. Crucible-compatible fuzz source out.
+          CI proves it: clean vault passes, planted twin fails.
+        </p>
+      </article>
+
+      <article class="cf-blog-card">
+        <h2><a href="/blog/01_caliperforge-origins">cf-invariants, building the missing layer in Cairo testing</a></h2>
+        <p class="dateline">2026-06-01</p>
+        <p>
+          A Rust CLI sidecar that adds stateful invariant testing
+          to Cairo 2.x. Three reference contracts on Starknet
+          Sepolia, each surfacing a planted bug on cold start.
+        </p>
+      </article>
+
   </section>
 </main>
 
 <div class="site-wrap"><footer class="site-footer">
-  <div>
-    <b>Work with us</b>
-    <p>If you maintain an open-source project that could use careful, reviewed contributions, write to michael@caliperforge.com. Every pull request is built by AI agents and signed off by Michael Moffett before it is posted. <a href="/ai-disclosure">How we work</a>.</p>
-  </div>
-  <ul>
-    <li>CaliperForge · Paris, France</li>
-    <li><a href="https://github.com/caliperforge" rel="me">Code on GitHub</a></li>
-    <li><a href="/blog/">The log</a></li>
-  </ul>
+<b>Work with us.</b> If you maintain an open-source project that could use careful, reviewed contributions, or you fund work like this, write to us.<br>
+CaliperForge · Paris, France · Notes on Substack · <a href="https://github.com/caliperforge" rel="me">Code on GitHub</a>
 </footer></div>
-
 </body>
 </html>

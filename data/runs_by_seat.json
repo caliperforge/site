@@ -9,75 +9,91 @@
   "rows": [
     [
       "typescript_specialist",
-      3038
+      5019
     ],
     [
       "brief_writer",
-      3003
+      4258
     ],
     [
       "senior_review",
-      1626
-    ],
-    [
-      "code_quality",
-      1288
+      2803
     ],
     [
       "director",
-      865
+      2212
+    ],
+    [
+      "code_quality",
+      1497
+    ],
+    [
+      "measurer",
+      927
+    ],
+    [
+      "python_specialist",
+      459
+    ],
+    [
+      "fixer",
+      310
     ],
     [
       "swift_specialist",
-      283
+      286
+    ],
+    [
+      "rust_specialist",
+      258
     ],
     [
       "orchestrator",
       208
     ],
     [
-      "fixer",
-      205
-    ],
-    [
-      "python_specialist",
-      181
-    ],
-    [
-      "researcher",
-      150
-    ],
-    [
-      "web_specialist",
-      124
-    ],
-    [
-      "design",
-      96
-    ],
-    [
-      "rust_specialist",
-      86
-    ],
-    [
-      "fetcher",
-      77
-    ],
-    [
-      "kotlin_specialist",
-      75
-    ],
-    [
       "writer",
-      71
+      208
     ],
     [
       "text_review",
-      70
+      197
+    ],
+    [
+      "researcher",
+      188
+    ],
+    [
+      "fizz_lean_generator",
+      161
+    ],
+    [
+      "fetcher",
+      157
+    ],
+    [
+      "web_specialist",
+      138
+    ],
+    [
+      "design",
+      103
+    ],
+    [
+      "kotlin_specialist",
+      87
+    ],
+    [
+      "fizz_generator",
+      69
     ],
     [
       "coo_lite",
       60
+    ],
+    [
+      "blind_review",
+      55
     ],
     [
       "outside_specialist",
@@ -88,28 +104,16 @@
       31
     ],
     [
-      "fizz_generator",
-      29
-    ],
-    [
-      "measurer",
-      22
-    ],
-    [
       "php_specialist",
       19
     ],
     [
-      "blind_review",
-      16
+      "growth_lead",
+      17
     ],
     [
       "ruby_specialist",
       7
-    ],
-    [
-      "growth_lead",
-      6
     ]
   ],
   "definition": "Every agent run, counted by the seat that ran it, highest first.",

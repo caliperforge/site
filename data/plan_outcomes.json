@@ -11,42 +11,52 @@
     [
       "bench",
       "done",
-      7
+      33
     ],
     [
       "bench",
       "refused",
-      2
+      11
     ],
     [
       "comms",
       "done",
-      32
+      88
+    ],
+    [
+      "comms",
+      "refused",
+      1
     ],
     [
       "pr_path",
       "blocked_on_ceo",
-      14
+      8
     ],
     [
       "pr_path",
       "done",
-      1536
+      2366
+    ],
+    [
+      "pr_path",
+      "queued",
+      1
     ],
     [
       "pr_path",
       "refused",
-      122
+      187
     ],
     [
-      "pr_path",
-      "running",
+      "research",
+      "blocked_on_ceo",
       1
     ],
     [
       "research",
       "done",
-      17
+      66
     ],
     [
       "research",
