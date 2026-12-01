@@ -22,6 +22,7 @@ var CFPrs = (function () {
   }
 
   function icon(field) {
+    if (!field) return '';
     return '<svg class="field-icon" aria-hidden="true"><use href="#f-' + field.replace(' ', '-') + '"/></svg>';
   }
 
@@ -79,7 +80,7 @@ var CFPrs = (function () {
         .map(function (s) { return count(g.prs, 'state', s) + ' ' + s; }).join(' · ');
       var head = '<tr class="group"><th colspan="3" scope="rowgroup"><span class="group-head">' +
         '<a href="https://github.com/' + esc(g.repo) + '">' + esc(g.repo) + '</a>' +
-        '<span class="group-field">' + icon(g.field) + esc(g.field) + '</span></span>' +
+        (g.field ? '<span class="group-field">' + icon(g.field) + esc(g.field) + '</span>' : '') + '</span>' +
         '<span class="group-desc">' + esc(g.about) + (states ? ' · ' + states : '') + '</span></th></tr>';
       var rows = g.prs.map(function (p, i) { return row(p, i >= keep); }).join('');
       var more = g.prs.length > keep
