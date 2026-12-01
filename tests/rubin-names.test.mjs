@@ -9,7 +9,7 @@ const notOk = { ok: false, json: async () => ({}) };
 const settle = () => new Promise((resolve) => setImmediate(resolve));
 
 const data = JSON.parse(source('data/rubin_names.json'));
-const page = source('blog/37_rubin-names.html');
+const page = source('blog/33a_rubin-names.html');
 const spans = [...page.matchAll(/<span data-rubin="(\w+)">([^<]*)<\/span>/g)].map((m) => ({ key: m[1], text: m[2] }));
 const column = (name) => data.rows.map((r) => r[data.columns.indexOf(name)]);
 const sum = (xs) => xs.reduce((a, b) => a + b, 0);
