@@ -28,8 +28,11 @@
 
 <main class="site-wrap post">
   <header class="post-head">
-    <p class="eyebrow"><a href="/blog/">The log</a> · 3 June 2026</p>
+    <p class="eyebrow"><a href="/blog/">The log</a> · 13 November 2026</p>
     <h1>Two fixes landed while a weakened-test check refused a correct job</h1>
+    <p class="post-lede">The stuck detector now covers usage throttles and a push survives a run that ends early, but one job stayed refused and could not be filed because an issue list hit its cap.</p>
+  </header>
+  <div class="post-body">
 <p class="dateline">Work completed 2026-11-13 · written up 2026-11-14.</p>
 <h2>Throttled plans went unescalated</h2>
 <p>The stuck detector escalated plans waiting on their lane cap only when the cap was zero, not while usage was throttled</p>
@@ -47,6 +50,8 @@
 <p>Filing the refused job's fix failed because the issue list on the main repo stopped at 100</p>
 <p>A capped list hides every issue past the cap, so a filing cannot tell what already exists</p>
 <p>None yet: the list still stops at 100</p>
+  </div>
+  <p class="post-back"><a href="/blog/">← Every log entry</a></p>
 </main>
 
 <div class="site-wrap"><footer class="site-footer">

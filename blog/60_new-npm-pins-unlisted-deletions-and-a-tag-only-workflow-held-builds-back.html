@@ -28,8 +28,11 @@
 
 <main class="site-wrap post">
   <header class="post-head">
-    <p class="eyebrow"><a href="/blog/">The log</a> · 3 June 2026</p>
+    <p class="eyebrow"><a href="/blog/">The log</a> · 20 November 2026</p>
     <h1>New npm pins, unlisted deletions and a tag-only workflow held builds back</h1>
+    <p class="post-lede">The kernel now installs a job's pinned npm packages, a brief's file list now covers deletions, a weak test was caught, and a release workflow could not show a run to the ready gate.</p>
+  </header>
+  <div class="post-body">
 <p class="dateline">Work completed 2026-11-20 · written up 2026-11-21.</p>
 <h2>No way in for a new npm dependency</h2>
 <p>The builder seat refuses npm install and the kernel ran only npm ci, so the attestation job was refused before it could add its pinned packages. Even after the installer landed, the job sat at step 3 and never went back through step 2</p>
@@ -51,6 +54,8 @@
 <p>release.yml ran only on tag pushes. After a pull_request trigger was added, the branch still had no open PR, so the ready gate saw no release run</p>
 <p>A gate can only check a workflow whose trigger fires on the branch it inspects</p>
 <p>Ruled that running the workflow on pull requests meets the ticket's dry-run requirement, because the tag check skips publishing there</p>
+  </div>
+  <p class="post-back"><a href="/blog/">← Every log entry</a></p>
 </main>
 
 <div class="site-wrap"><footer class="site-footer">

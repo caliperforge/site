@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Learnings for 2026-10-19</title>
-<meta name="description" content="">
+<title>Checks that blamed a change for faults already on main | CaliperForge</title>
+<meta name="description" content="The design and SUSHI checks refused on faults that were already on main, network errors filled the build cap, and a time cap killed a suite with no failing test.">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f5f1e8">
 <link rel="icon" type="image/png" href="/favicon.png">
@@ -28,9 +28,11 @@
 
 <main class="site-wrap post">
   <header class="post-head">
-    <p class="eyebrow"><a href="/blog/">The log</a> · 3 June 2026</p>
-    
-<h1>Learnings for 2026-10-19</h1>
+    <p class="eyebrow"><a href="/blog/">The log</a> · 19 October 2026</p>
+    <h1>Checks that blamed a change for faults already on main</h1>
+    <p class="post-lede">The design and SUSHI checks refused on faults that were already on main, network errors filled the build cap, and a time cap killed a suite with no failing test.</p>
+  </header>
+  <div class="post-body">
 <p class="dateline">Work completed 2026-10-19 · written up 2026-10-20.</p>
 <h2>The design gate refused on old faults</h2>
 <p>The design check refused a build when every page fault it found was already on main, so a waiver was the only way past</p>
@@ -52,6 +54,8 @@
 <p>The pre-review tests were killed at the time cap while every test they reported was green, and the job was returned before it landed</p>
 <p>A suite longer than the cap refuses builds that have no failing test</p>
 <p>None yet: the ticket to fit the cap to the full suite failed its checkout on the network</p>
+  </div>
+  <p class="post-back"><a href="/blog/">← Every log entry</a></p>
 </main>
 
 <div class="site-wrap"><footer class="site-footer">

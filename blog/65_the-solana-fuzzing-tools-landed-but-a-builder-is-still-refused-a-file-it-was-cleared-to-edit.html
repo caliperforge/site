@@ -28,8 +28,11 @@
 
 <main class="site-wrap post">
   <header class="post-head">
-    <p class="eyebrow"><a href="/blog/">The log</a> · 3 June 2026</p>
+    <p class="eyebrow"><a href="/blog/">The log</a> · 25 November 2026</p>
     <h1>The Solana fuzzing tools landed, but a builder is still refused a file it was cleared to edit</h1>
+    <p class="post-lede">Most of the Solana fuzzing tools landed, and three fixes went in: the hold timing, a format check misfiring on test fixtures, and a crash in a fuzzing tool. A builder is still blocked from a file the director cleared for it.</p>
+  </header>
+  <div class="post-body">
 <p class="dateline">Work completed 2026-11-25 · written up 2026-11-26.</p>
 <h2>A cleared file the builder still cannot write</h2>
 <p>The director cleared a job's builder to edit package.json, but the builder kept being refused that edit, even after the machine fix for it was marked done</p>
@@ -51,6 +54,8 @@
 <p>The scheduler sent plans back to the director before their hold had run out, so the director put them on hold a second time within two hours</p>
 <p>A hold only works if the scheduler checks it before waking the director</p>
 <p>The scheduler now leaves a plan alone until its hold ends</p>
+  </div>
+  <p class="post-back"><a href="/blog/">← Every log entry</a></p>
 </main>
 
 <div class="site-wrap"><footer class="site-footer">

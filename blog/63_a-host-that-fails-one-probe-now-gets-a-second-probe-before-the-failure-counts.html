@@ -28,8 +28,11 @@
 
 <main class="site-wrap post">
   <header class="post-head">
-    <p class="eyebrow"><a href="/blog/">The log</a> · 3 June 2026</p>
+    <p class="eyebrow"><a href="/blog/">The log</a> · 23 November 2026</p>
     <h1>A host that fails one probe now gets a second probe before the failure counts</h1>
+    <p class="post-lede">A single failed probe no longer closes a host's verdict, the build seat now gets its npm packages installed for it, and the fuzz-rig lane built its parts in dependency order while one measurer kept getting refused for citing the wrong files.</p>
+  </header>
+  <div class="post-body">
 <p class="dateline">Work completed 2026-11-23 · written up 2026-11-24.</p>
 <h2>One network blip closed a host's verdict</h2>
 <p>A host that failed a single probe was counted as down, even though the blip could have been on the network side; the live pass now probes it once more first</p>
@@ -51,6 +54,8 @@
 <p>The new repo held only a LICENSE file, so the plans that needed the runner were parked and the skeleton was let past the lane's concurrency cap to land first</p>
 <p>Phases that plug into a runner can't be built before the runner is on main</p>
 <p>The operator parked the dependent plans and let the skeleton past the lane cap</p>
+  </div>
+  <p class="post-back"><a href="/blog/">← Every log entry</a></p>
 </main>
 
 <div class="site-wrap"><footer class="site-footer">

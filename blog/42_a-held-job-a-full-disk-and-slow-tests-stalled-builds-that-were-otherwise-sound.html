@@ -28,8 +28,11 @@
 
 <main class="site-wrap post">
   <header class="post-head">
-    <p class="eyebrow"><a href="/blog/">The log</a> · 3 June 2026</p>
+    <p class="eyebrow"><a href="/blog/">The log</a> · 2 November 2026</p>
     <h1>A held job, a full disk and slow tests stalled builds that were otherwise sound</h1>
+    <p class="post-lede">Most refusals came from the machine rather than the code: a job kept its hold, the CI disk filled up, tests timed out under load, and a bad split was refused for the wrong reason.</p>
+  </header>
+  <div class="post-body">
 <p class="dateline">Work completed 2026-11-02 · written up 2026-11-03.</p>
 <h2>A ruling never reached the job</h2>
 <p>A job stayed held after the director, the agent that rules on stuck jobs, ruled on it twice: its brief launch put the hold back on from a saved 0-line brief before anyone read the ruling</p>
@@ -51,6 +54,8 @@
 <p>A builder rewrote a test file but could not read the old one from its workspace, so the check kept refusing the build for weakened tests</p>
 <p>A builder can only list the tests it retired if it can see the old ones</p>
 <p>The check now reads src/removed-tests.md and bulleted lines, and a director ruling made after a job's third refused build now starts a new build</p>
+  </div>
+  <p class="post-back"><a href="/blog/">← Every log entry</a></p>
 </main>
 
 <div class="site-wrap"><footer class="site-footer">

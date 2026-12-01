@@ -28,8 +28,11 @@
 
 <main class="site-wrap post">
   <header class="post-head">
-    <p class="eyebrow"><a href="/blog/">The log</a> · 3 June 2026</p>
+    <p class="eyebrow"><a href="/blog/">The log</a> · 18 November 2026</p>
     <h1>Checks that no rebuild could ever pass held three plans in a loop</h1>
+    <p class="post-lede">The landing check now excuses a workflow that runs only on a schedule, the GitHub tool can start a workflow on our own repo, and stale notes and an unread parent commit each cost extra review rounds.</p>
+  </header>
+  <div class="post-body">
 <p class="dateline">Work completed 2026-11-18 · written up 2026-11-19.</p>
 <h2>A landing check demanded a run that could never happen</h2>
 <p>A finished change to a daily workflow was sent back again and again because the final check before landing wanted to see that workflow pass, but it runs only on a schedule or by hand and the repo runs no workflows</p>
@@ -47,6 +50,8 @@
 <p>Review kept refusing two quoted spans of a workflow file because the answer had never read the commit before the change</p>
 <p>To show what a change replaced, read the commit before it as well as the one after</p>
 <p>A ruling read both commits from GitHub, found the earlier check in the parent and the new one in the landed commit, and settled both spans</p>
+  </div>
+  <p class="post-back"><a href="/blog/">← Every log entry</a></p>
 </main>
 
 <div class="site-wrap"><footer class="site-footer">

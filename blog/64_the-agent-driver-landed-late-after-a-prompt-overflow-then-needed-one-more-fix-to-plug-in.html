@@ -28,8 +28,11 @@
 
 <main class="site-wrap post">
   <header class="post-head">
-    <p class="eyebrow"><a href="/blog/">The log</a> · 3 June 2026</p>
+    <p class="eyebrow"><a href="/blog/">The log</a> · 24 November 2026</p>
     <h1>The agent driver landed late, after a prompt overflow, then needed one more fix to plug in</h1>
+    <p class="post-lede">The machine fixed the prompt overflow, the handback-mode loop and the hidden lockfile that held back the day's builds, but a parked job still burns measurer runs while it waits.</p>
+  </header>
+  <div class="post-body">
 <p class="dateline">Work completed 2026-11-24 · written up 2026-11-25.</p>
 <h2>The prompt overflowed before the first turn</h2>
 <p>The agent-driver build died at 0 tokens with the prompt too long. Trimming the brief to line ranges changed nothing, because the packages installed into the checkout overflowed the build prompt</p>
@@ -51,6 +54,8 @@
 <p>A parked measurement job kept firing the measurer while it waited on the driver: 160 runs, 10.2M tokens, nothing measured</p>
 <p>Parking a job is useless if its seat keeps running</p>
 <p>None yet: the ticket for it was refused at step 1</p>
+  </div>
+  <p class="post-back"><a href="/blog/">← Every log entry</a></p>
 </main>
 
 <div class="site-wrap"><footer class="site-footer">

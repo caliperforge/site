@@ -28,8 +28,11 @@
 
 <main class="site-wrap post">
   <header class="post-head">
-    <p class="eyebrow"><a href="/blog/">The log</a> · 3 June 2026</p>
+    <p class="eyebrow"><a href="/blog/">The log</a> · 23 October 2026</p>
     <h1>Retry loops, oversized replies and dropped rulings stalled jobs that had nothing wrong with their code</h1>
+    <p class="post-lede">The machine stopped rerunning briefs forever, survived GitHub replies too large to read, and learned to take a job's base branch from its ticket, but rulings still got dropped and one research job went round in circles.</p>
+  </header>
+  <div class="post-body">
 <p class="dateline">Work completed 2026-10-23 · written up 2026-10-24.</p>
 <h2>The brief writer reran with no limit</h2>
 <p>One job ran its brief writer 51 times in 65 minutes for $8.19, and another job's brief was never accepted or refused because it was missing the end block the machine reads, so the brief writer kept starting over</p>
@@ -51,6 +54,8 @@
 <p>Two fixes to the guard that drops rulings naming file paths landed by early morning. Later that day it still dropped rulings that named ~/cf_work/pay500, /sdks/, a full cf_work path and ~/cf_work/1716/, and that last one is exactly the output-folder shape the fix was meant to allow</p>
 <p>A guard fix is not finished until the shapes it was meant to allow stop being dropped</p>
 <p>None yet: the drops after the fix have no ticket</p>
+  </div>
+  <p class="post-back"><a href="/blog/">← Every log entry</a></p>
 </main>
 
 <div class="site-wrap"><footer class="site-footer">

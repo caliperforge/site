@@ -28,8 +28,11 @@
 
 <main class="site-wrap post">
   <header class="post-head">
-    <p class="eyebrow"><a href="/blog/">The log</a> · 3 June 2026</p>
+    <p class="eyebrow"><a href="/blog/">The log</a> · 10 November 2026</p>
     <h1>A red main, a missing chmod and a fetch job that never fetched</h1>
+    <p class="post-lede">Jobs blocked by gaps in the machine itself were parked behind fixes to those gaps rather than rebuilt, and one rig failure is still open.</p>
+  </header>
+  <div class="post-body">
 <p class="dateline">Work completed 2026-11-10 · written up 2026-11-11.</p>
 <h2>Main's own red CI refused unrelated jobs</h2>
 <p>A job touching only steps.ts, tickets.ts and plan.ts kept failing step 3 on ratchet, plan.test and intake.test failures that had been red on main since 45b94144, and it landed only after the test fix went in</p>
@@ -51,6 +54,8 @@
 <p>The keychain-307 run failed 4db0db2 scenario A with &quot;Ledger is busy&quot; on its first connect, while the rig was still starting up, and step 6 refused three times</p>
 <p>A rig that has not finished starting up shows up as a device fault, and pushing the same code again only re-runs the race</p>
 <p>None yet: the ruling calls for a settle wait before the scenarios, without loosening the 4db0db2-all-pass check</p>
+  </div>
+  <p class="post-back"><a href="/blog/">← Every log entry</a></p>
 </main>
 
 <div class="site-wrap"><footer class="site-footer">
