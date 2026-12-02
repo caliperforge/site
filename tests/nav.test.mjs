@@ -4,25 +4,34 @@ import { readFileSync } from 'node:fs';
 
 const source = (file) => readFileSync(new URL('../' + file, import.meta.url), 'utf8');
 const count = (html, s) => html.split(s).length - 1;
-const LINK = '<a href="/astronomy">Astronomy</a>';
+const LINK = /<a href="\/astronomy"( aria-current="page")?>Astronomy<\/a>/g;
 const LOC = '<loc>https://caliperforge.com/astronomy</loc>';
-const pages = { 'index.html': '/', 'research.html': '/research', 'output.html': '/output', 'blog/index.html': '/blog/' };
+const pages = {
+  'index.html': null,
+  'research.html': '/research',
+  'work.html': '/work',
+  'astronomy.html': '/astronomy',
+  'blog/index.html': '/blog/',
+  'blog/05_jito-tippayment-and-ai-invariant-suggester-live.html': '/blog/',
+};
 
 function navLinksAstronomy(html, current) {
   const nav = html.match(/<nav class="site-nav"[^>]*>[^]*?<\/nav>/)[0];
-  const at = nav.indexOf(LINK);
-  return count(nav, LINK) === 1 && at > nav.indexOf('<a href="/output"') && at < nav.indexOf('<a href="/blog/"')
-    && count(html, 'aria-current') === 1 && nav.includes(`<a href="${current}" aria-current="page">`);
+  const links = [...nav.matchAll(LINK)];
+  return links.length === 1 && links[0].index > nav.indexOf('<a href="/research"') && links[0].index < nav.indexOf('<a href="/blog/"')
+    && count(html, 'aria-current') === (current ? 1 : 0) && (!current || nav.includes(`<a href="${current}" aria-current="page">`));
 }
 
-test('each page nav links /astronomy once between Output and Log, and only its own link is current', () => {
+test('each page nav links /astronomy once between Research and Log, and only its own link is current', () => {
   for (const [file, current] of Object.entries(pages)) {
     const html = source(file);
+    const [link] = html.match(LINK);
     assert.ok(navLinksAstronomy(html, current), file);
-    assert.ok(!navLinksAstronomy(html.replace(LINK, ''), current), file);
-    assert.ok(!navLinksAstronomy(html.replace(LINK, LINK + LINK), current), file);
-    assert.ok(!navLinksAstronomy(html.replace(LINK, LINK + '<a href="/astronomy" aria-current="page">Astronomy</a>'), current), file);
-    assert.ok(!navLinksAstronomy(html.replace(' aria-current="page"', ''), current), file);
+    assert.ok(!navLinksAstronomy(html.replace(link, ''), current), file);
+    assert.ok(!navLinksAstronomy(html.replace(link, link + link), current), file);
+    assert.ok(!navLinksAstronomy(html.replace(link, '').replace('<a href="/research"', link + '<a href="/research"'), current), file);
+    assert.ok(!navLinksAstronomy(html.replace(link, link + '<a href="/astronomy" aria-current="page">Astronomy</a>'), current), file);
+    assert.ok(!navLinksAstronomy(current ? html.replace(' aria-current="page"', '') : html.replace('<a href="/work"', '<a href="/work" aria-current="page"'), current), file);
   }
 });
 

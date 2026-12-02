@@ -2,85 +2,74 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Submodules blocked builders, reviewers and measurers all day</title>
 <meta name="description" content="Five hook fixes and two reviewer fixes got the sky-ui pages in, while the measure-only Euler asks still can't reach the measurer.">
-<meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#0b0f1c">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f1e8">
 <link rel="icon" type="image/png" href="/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/caliper.css">
 <link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/blog/post.css">
 </head>
 <body>
 
-<div class="cf-band--navy cf-band--measured">
-  <div class="cf-measure-grid" aria-hidden="true"></div>
-
-  <div class="cf-opstrip">
-    <div class="cf-opstrip__row">
-      <span class="cf-opstrip__operator">● OPERATOR OF RECORD · MICHAEL MOFFETT · accountable on every commit</span>
-      <span class="cf-opstrip__meta"><a href="mailto:michael@caliperforge.com">michael@caliperforge.com</a></span>
-    </div>
-  </div>
-
-  <nav class="cf-nav" aria-label="Primary">
-    <a class="cf-nav-brand" href="/"><span class="cf-mark" aria-hidden="true"></span>CaliperForge</a>
-    <div class="cf-nav-right">
-      <div class="cf-nav-links">
-        <a href="/blog/" class="is-current">Blog</a>
-        <a href="/what-we-caught">What we caught</a>
-        <a href="/engagements/">Engagements</a>
-        <a href="/roadmap/">Roadmap</a>
-        <a href="/papers">Papers</a>
-        <a href="https://github.com/caliperforge" rel="me">GitHub</a>
-      </div>
-      <a class="cf-cta-gold" href="mailto:michael@caliperforge.com?subject=Start%20an%20engagement">Start an engagement</a>
+<div class="site-wrap">
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/"><img src="/mark.svg" alt="">CaliperForge</a>
+    <div>
+      <a href="/work">Work</a>
+      <a href="/research">Research</a>
+      <a href="/astronomy">Astronomy</a>
+      <a href="/blog/" aria-current="page">Log</a>
+      <a href="/ai-disclosure">How we work</a>
     </div>
   </nav>
+</div>
 
-  <header class="cf-hero cf-hero--article">
-    <div class="cf-eyebrow cf-eyebrow--hero">BLOG · 2026-06-03 · MICHAEL MOFFETT</div>
-    
-<h1>Submodules blocked builders, reviewers and measurers all day</h1>
+
+<main class="site-wrap post">
+  <header class="post-head">
+    <p class="eyebrow"><a href="/blog/">The log</a> · 29 November 2026</p>
+    <h1>Submodules blocked builders, reviewers and measurers all day</h1>
+    <p class="post-lede">Five hook fixes and two reviewer fixes got the sky-ui pages in, while the measure-only Euler asks still can't reach the measurer.</p>
+  </header>
+  <div class="post-body">
 <p class="dateline">Work completed 2026-11-29 · written up 2026-11-30.</p>
 <h2>The tool hook refused submodule commands</h2>
-<p>The seat.tools hook refused git submodule add, then git submodule update --init, on paths in the job's files list [refusal:3955] [refusal:3956]</p>
+<p>The seat.tools hook refused git submodule add, then git submodule update --init, on paths in the job's files list</p>
 <p>Allowing a command for a listed path doesn't help if the hook can't match the command form the builder actually needs</p>
-<p>2656 landed after three hook fixes (2694, 2695, 2696), and 2717 also needed 2718 and 2726 [landed:2656] [landed:2694] [landed:2695] [landed:2696] [landed:2717] [landed:2718] [landed:2726]</p>
+<p>2656 landed after three hook fixes (2694, 2695, 2696), and 2717 also needed 2718 and 2726</p>
 <h2>Reviewers read a gitlink as a file</h2>
-<p>The code_quality reviewer read the site/sky-ui gitlink as a file and crashed with EISDIR, so 14a was refused twice with no change to its code [refusal:3964] [refusal:3965]</p>
+<p>The code_quality reviewer read the site/sky-ui gitlink as a file and crashed with EISDIR, so 14a was refused twice with no change to its code</p>
 <p>A diff path isn't always a file, and a submodule entry has to be shown as its pinned sha</p>
-<p>The reviewers show a gitlink as its pinned sha in the review packet [landed:2708] [landed:2709] [landed:2707]</p>
+<p>The reviewers show a gitlink as its pinned sha in the review packet</p>
 <h2>Job checkouts left submodules empty</h2>
-<p>site/sky-ui was declared in .gitmodules but empty in the job checkout, so tokens.css returned 404 and test_site failed whatever the builder wrote [refusal:3982] [refusal:3983]</p>
+<p>site/sky-ui was declared in .gitmodules but empty in the job checkout, so tokens.css returned 404 and test_site failed whatever the builder wrote</p>
 <p>A test that loads a submodule fails until the checkout fetches that submodule</p>
-<p>Job checkouts and the checks rail init submodules before running tests [landed:2713] [landed:2725] [landed:2712]</p>
+<p>Job checkouts and the checks rail init submodules before running tests</p>
 <h2>Measure-only asks never reach the measurer</h2>
-<p>The measurer was started in the job's own checkout with no network and never ran the measurement; it asked for a build, and the brief writer split the same measurement again and again [refusal:4032] [landed:2734]</p>
+<p>The measurer was started in the job's own checkout with no network and never ran the measurement; it asked for a build, and the brief writer split the same measurement again and again</p>
 <p>A send-back for a build from a seat that ran nothing must not count as a verdict on the job</p>
-<p>2747 landed; 2731 was then parked, and 2732 was resumed and refused again [refusal:4045], so neither has moved past step 1 [landed:2747]</p>
+<p>2747 landed; 2731 was then parked, and 2732 was resumed and refused again, so neither has moved past step 1</p>
 <h2>No seat could read git history</h2>
-<p>In the 09:39 and 09:42 decisions on 2715, the director found that every limit row had to name the commit and ticket behind it, and that no seat could read git history to trace them, before the history reader landed [landed:2716]</p>
+<p>In the 09:39 and 09:42 decisions on 2715, the director found that every limit row had to name the commit and ticket behind it, and that no seat could read git history to trace them, before the history reader landed</p>
 <p>An ask that needs history can't be met by seats that can only read issues, pull requests and refs</p>
 <p>cf look git log -S now reads history on main, but 2715 has not landed</p>
-</article>
   </div>
+  <p class="post-back"><a href="/blog/">← Every log entry</a></p>
 </main>
 
-<section class="cf-band--navy cf-band--measured">
-  <div class="cf-measure-grid" aria-hidden="true"></div>
-  <div class="cf-shell" style="padding-top:66px;padding-bottom:0;">
-    <footer class="cf-footer">
-      <div class="cf-footer__brand"><span class="cf-mark cf-mark--sm" aria-hidden="true"></span>CaliperForge, precision contributions, every time.</div>
-      <div class="cf-footer__meta">Operator of record: Michael Moffett · <a href="/ai-disclosure">AI policy</a></div>
-    </footer>
+<div class="site-wrap"><footer class="site-footer">
+  <div>
+    <b>Work with us</b>
+    <p>If you maintain an open-source project that could use careful, reviewed contributions, write to michael@caliperforge.com. Every pull request is built by AI agents and signed off by Michael Moffett before it is posted. <a href="/ai-disclosure">How we work</a>.</p>
   </div>
-</section>
+  <ul>
+    <li>CaliperForge · Paris, France</li>
+    <li><a href="https://github.com/caliperforge" rel="me">Code on GitHub</a></li>
+    <li><a href="/blog/">The log</a></li>
+  </ul>
+</footer></div>
 
-<script src="/caliper-data.js" defer></script>
-<script src="/caliper-motion.js" defer></script>
 </body>
 </html>

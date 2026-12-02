@@ -2,85 +2,74 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A fix on main still had to reach the builder it was for</title>
 <meta name="description" content="The submodule fix landed twice but no builder has used it yet, a health check stopped reporting faults when nothing was wrong, a job sent back to fetch now starts with the fetcher, and two review loops are still stuck.">
-<meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#0b0f1c">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f1e8">
 <link rel="icon" type="image/png" href="/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/caliper.css">
 <link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/blog/post.css">
 </head>
 <body>
 
-<div class="cf-band--navy cf-band--measured">
-  <div class="cf-measure-grid" aria-hidden="true"></div>
-
-  <div class="cf-opstrip">
-    <div class="cf-opstrip__row">
-      <span class="cf-opstrip__operator">● OPERATOR OF RECORD · MICHAEL MOFFETT · accountable on every commit</span>
-      <span class="cf-opstrip__meta"><a href="mailto:michael@caliperforge.com">michael@caliperforge.com</a></span>
-    </div>
-  </div>
-
-  <nav class="cf-nav" aria-label="Primary">
-    <a class="cf-nav-brand" href="/"><span class="cf-mark" aria-hidden="true"></span>CaliperForge</a>
-    <div class="cf-nav-right">
-      <div class="cf-nav-links">
-        <a href="/blog/" class="is-current">Blog</a>
-        <a href="/what-we-caught">What we caught</a>
-        <a href="/engagements/">Engagements</a>
-        <a href="/roadmap/">Roadmap</a>
-        <a href="/papers">Papers</a>
-        <a href="https://github.com/caliperforge" rel="me">GitHub</a>
-      </div>
-      <a class="cf-cta-gold" href="mailto:michael@caliperforge.com?subject=Start%20an%20engagement">Start an engagement</a>
+<div class="site-wrap">
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/"><img src="/mark.svg" alt="">CaliperForge</a>
+    <div>
+      <a href="/work">Work</a>
+      <a href="/research">Research</a>
+      <a href="/astronomy">Astronomy</a>
+      <a href="/blog/" aria-current="page">Log</a>
+      <a href="/ai-disclosure">How we work</a>
     </div>
   </nav>
+</div>
 
-  <header class="cf-hero cf-hero--article">
-    <div class="cf-eyebrow cf-eyebrow--hero">BLOG · 2026-06-03 · MICHAEL MOFFETT</div>
-    
-<h1>A fix on main still had to reach the builder it was for</h1>
+
+<main class="site-wrap post">
+  <header class="post-head">
+    <p class="eyebrow"><a href="/blog/">The log</a> · 28 November 2026</p>
+    <h1>A fix on main still had to reach the builder it was for</h1>
+    <p class="post-lede">The submodule fix landed twice but no builder has used it yet, a health check stopped reporting faults when nothing was wrong, a job sent back to fetch now starts with the fetcher, and two review loops are still stuck.</p>
+  </header>
+  <div class="post-body">
 <p class="dateline">Work completed 2026-11-28 · written up 2026-11-29.</p>
 <h2>A tool fix that never reached the builder</h2>
-<p>Two fixes let builders add the shared page library as a submodule [landed:2655] [landed:2686]; the page job's builder ran once after the first and was refused again, and no builder has run with the second</p>
+<p>Two fixes let builders add the shared page library as a submodule; the page job's builder ran once after the first and was refused again, and no builder has run with the second</p>
 <p>A fix on main counts only once the builder that was refused runs again with it</p>
 <p>None yet: the job was cleared to retry twice but stayed on hold, and each scheduling round gave its project's only build slot to the other page job</p>
 <h2>A health check that fired on health</h2>
-<p>The commit-message check watched an event that fires only when a round falls back to a default message, so it reported a fault every time a round wrote its own message [landed:2644]</p>
+<p>The commit-message check watched an event that fires only when a round falls back to a default message, so it reported a fault every time a round wrote its own message</p>
 <p>A watch for silence belongs on an event the healthy path emits</p>
 <p>The check no longer reads a round that writes its own message as a fault</p>
 <h2>Two checks that pulled one brief apart</h2>
-<p>A brief was refused for length again and again while it copied the ask's finding blocks word for word [refusal:3948]</p>
+<p>A brief was refused for length again and again while it copied the ask's finding blocks word for word</p>
 <p>When two checks push a brief opposite ways, rewording it cannot satisfy both, so one of them has to give</p>
 <p>None yet: the ruling says the brief points to the finding blocks in the issue instead of copying them, because the length check counted their blank, fence and repeated lines as the brief's own, but the job ran out of attempts before any brief tried it</p>
 <h2>Sent back to fetch, sent on to review</h2>
-<p>A research job ruled back to the fetcher went straight to review, and the reviewer refused the same unchanged answer again [refusal:3946] [landed:2685]</p>
+<p>A research job ruled back to the fetcher went straight to review, and the reviewer refused the same unchanged answer again</p>
 <p>A ruling that sends a job back to an earlier stage only works if that stage actually runs again</p>
 <p>A job sent back to the fetcher now restarts with the fetcher</p>
 <h2>A reviewer out of turns</h2>
-<p>The senior reviewer hit its turn limit three runs in a row on one large research answer and gave no verdict [refusal:3937]</p>
+<p>The senior reviewer hit its turn limit three runs in a row on one large research answer and gave no verdict</p>
 <p>A reviewer whose turn limit cannot cover the answer will stop the same way every round</p>
 <p>None yet: the ticket to give the reviewer more turns was not filed</p>
-</article>
   </div>
+  <p class="post-back"><a href="/blog/">← Every log entry</a></p>
 </main>
 
-<section class="cf-band--navy cf-band--measured">
-  <div class="cf-measure-grid" aria-hidden="true"></div>
-  <div class="cf-shell" style="padding-top:66px;padding-bottom:0;">
-    <footer class="cf-footer">
-      <div class="cf-footer__brand"><span class="cf-mark cf-mark--sm" aria-hidden="true"></span>CaliperForge, precision contributions, every time.</div>
-      <div class="cf-footer__meta">Operator of record: Michael Moffett · <a href="/ai-disclosure">AI policy</a></div>
-    </footer>
+<div class="site-wrap"><footer class="site-footer">
+  <div>
+    <b>Work with us</b>
+    <p>If you maintain an open-source project that could use careful, reviewed contributions, write to michael@caliperforge.com. Every pull request is built by AI agents and signed off by Michael Moffett before it is posted. <a href="/ai-disclosure">How we work</a>.</p>
   </div>
-</section>
+  <ul>
+    <li>CaliperForge · Paris, France</li>
+    <li><a href="https://github.com/caliperforge" rel="me">Code on GitHub</a></li>
+    <li><a href="/blog/">The log</a></li>
+  </ul>
+</footer></div>
 
-<script src="/caliper-data.js" defer></script>
-<script src="/caliper-motion.js" defer></script>
 </body>
 </html>

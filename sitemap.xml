@@ -1,172 +1,89 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://caliperforge.com/</loc>
-    <lastmod>2026-07-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/roadmap/</loc>
-    <lastmod>2026-06-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/papers</loc>
-    <lastmod>2026-06-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/papers/bnb_invariants_whitepaper_2026-06-27.pdf</loc>
-    <lastmod>2026-06-28</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/ai-disclosure</loc>
-    <lastmod>2026-06-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/astronomy</loc>
-    <lastmod>2026-10-24</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/blog/</loc>
-    <lastmod>2026-07-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/blog/01_caliperforge-origins</loc>
-    <lastmod>2026-05-28</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/blog/02_cf-invariants-anchor-on-crucible</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/blog/03_cairo-references-expansion-and-chimera-template-pack</loc>
-    <lastmod>2026-06-02</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/blog/04_cf-invariants-jito-first-real-protocol-harnessed</loc>
-    <lastmod>2026-06-03</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/blog/05_jito-tippayment-and-ai-invariant-suggester-live</loc>
-    <lastmod>2026-06-04</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/blog/06_cf-invariants-sepolia-suite-expansion-6-to-12-and-ci-green</loc>
-    <lastmod>2026-06-08</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/blog/07_exploit-invariant-atlas</loc>
-    <lastmod>2026-06-09</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/blog/08_planted-twin-methodology</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/blog/09_authentication-is-not-authorization</loc>
-    <lastmod>2026-06-19</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/blog/10_cross-layer-conservation-aztec</loc>
-    <lastmod>2026-06-21</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/blog/11_syscoin-conservation-mint-without-burn</loc>
-    <lastmod>2026-06-22</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/blog/12_liquidity-penalty-conservation-uniswap-v4-hook</loc>
-    <lastmod>2026-07-06</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/blog/13_fee-direction-integrity-uniswap-v4-hook</loc>
-    <lastmod>2026-07-10</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/blog/14_share-accounting-solvency-euler-earn-m01</loc>
-    <lastmod>2026-07-10</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/blog/16_the-gate-that-caught-the-secret-scan-gap</loc>
-    <lastmod>2026-07-14</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/blog/17_multi-seed-reachability-hardening</loc>
-    <lastmod>2026-07-14</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://caliperforge.com/blog/18_uniswap-v4-hook-census</loc>
-    <lastmod>2026-08-01</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0.6</priority>
-  </url>
-
+  <url><loc>https://caliperforge.com/</loc></url>
+  <url><loc>https://caliperforge.com/ai-disclosure</loc></url>
+  <url><loc>https://caliperforge.com/astronomy</loc></url>
+  <url><loc>https://caliperforge.com/nine-gates-zero-facts</loc></url>
+  <url><loc>https://caliperforge.com/papers</loc></url>
+  <url><loc>https://caliperforge.com/research</loc></url>
+  <url><loc>https://caliperforge.com/what-we-caught</loc></url>
+  <url><loc>https://caliperforge.com/work</loc></url>
+  <url><loc>https://caliperforge.com/blog/</loc></url>
+  <url><loc>https://caliperforge.com/roadmap/</loc></url>
+  <url><loc>https://caliperforge.com/engagements/</loc></url>
+  <url><loc>https://caliperforge.com/papers/bnb_invariants_whitepaper_2026-06-27.pdf</loc></url>
+  <url><loc>https://caliperforge.com/blog/01_caliperforge-origins</loc></url>
+  <url><loc>https://caliperforge.com/blog/02_cf-invariants-anchor-on-crucible</loc></url>
+  <url><loc>https://caliperforge.com/blog/03_cairo-references-expansion-and-chimera-template-pack</loc></url>
+  <url><loc>https://caliperforge.com/blog/04_cf-invariants-jito-first-real-protocol-harnessed</loc></url>
+  <url><loc>https://caliperforge.com/blog/05_jito-tippayment-and-ai-invariant-suggester-live</loc></url>
+  <url><loc>https://caliperforge.com/blog/06_cf-invariants-sepolia-suite-expansion-6-to-12-and-ci-green</loc></url>
+  <url><loc>https://caliperforge.com/blog/07_exploit-invariant-atlas</loc></url>
+  <url><loc>https://caliperforge.com/blog/08_planted-twin-methodology</loc></url>
+  <url><loc>https://caliperforge.com/blog/09_authentication-is-not-authorization</loc></url>
+  <url><loc>https://caliperforge.com/blog/10_cross-layer-conservation-aztec</loc></url>
+  <url><loc>https://caliperforge.com/blog/11_syscoin-conservation-mint-without-burn</loc></url>
+  <url><loc>https://caliperforge.com/blog/12_liquidity-penalty-conservation-uniswap-v4-hook</loc></url>
+  <url><loc>https://caliperforge.com/blog/13_fee-direction-integrity-uniswap-v4-hook</loc></url>
+  <url><loc>https://caliperforge.com/blog/14_share-accounting-solvency-euler-earn-m01</loc></url>
+  <url><loc>https://caliperforge.com/blog/15_review-layer-caught-build-layer-attribution-error</loc></url>
+  <url><loc>https://caliperforge.com/blog/16_the-gate-that-caught-the-secret-scan-gap</loc></url>
+  <url><loc>https://caliperforge.com/blog/17_multi-seed-reachability-hardening</loc></url>
+  <url><loc>https://caliperforge.com/blog/18_uniswap-v4-hook-census</loc></url>
+  <url><loc>https://caliperforge.com/blog/19_the-clean-zero-gate</loc></url>
+  <url><loc>https://caliperforge.com/blog/20_nine-gates-zero-facts</loc></url>
+  <url><loc>https://caliperforge.com/blog/21_32-days-one-operator-an-ai-agentic-company</loc></url>
+  <url><loc>https://caliperforge.com/blog/22_right-denom-wrong-channel-ibc-source-validation</loc></url>
+  <url><loc>https://caliperforge.com/blog/23_flashloan-solvency-blendv2-soroban-invariant-atlas</loc></url>
+  <url><loc>https://caliperforge.com/blog/24_thirty-eight-refusals-fifteen-plans-through-them</loc></url>
+  <url><loc>https://caliperforge.com/blog/25_learnings-for-2026-10-11</loc></url>
+  <url><loc>https://caliperforge.com/blog/26_learnings-for-2026-10-12</loc></url>
+  <url><loc>https://caliperforge.com/blog/27_learnings-for-2026-10-13</loc></url>
+  <url><loc>https://caliperforge.com/blog/28_learnings-for-2026-10-14</loc></url>
+  <url><loc>https://caliperforge.com/blog/29_learnings-for-2026-10-15</loc></url>
+  <url><loc>https://caliperforge.com/blog/30_learnings-for-2026-10-16</loc></url>
+  <url><loc>https://caliperforge.com/blog/31_learnings-for-2026-10-17</loc></url>
+  <url><loc>https://caliperforge.com/blog/32_learnings-for-2026-10-18</loc></url>
+  <url><loc>https://caliperforge.com/blog/32a_learnings-for-2026-10-19</loc></url>
+  <url><loc>https://caliperforge.com/blog/32b_learnings-for-2026-10-20</loc></url>
+  <url><loc>https://caliperforge.com/blog/32c_drift-rules-stopped-flagging-the-escalations-the-machine-raises-on-purpose</loc></url>
+  <url><loc>https://caliperforge.com/blog/32d_rulings-that-never-reached-the-seat-they-were-meant-for</loc></url>
+  <url><loc>https://caliperforge.com/blog/33_retry-loops-oversized-replies-and-dropped-rulings-stalled-jobs-that-had-nothing-wrong-with-their-code</loc></url>
+  <url><loc>https://caliperforge.com/blog/33a_rubin-names</loc></url>
+  <url><loc>https://caliperforge.com/blog/34_a-job-left-on-the-wrong-branch-and-a-check-that-threw-out-decisions</loc></url>
+  <url><loc>https://caliperforge.com/blog/35_checks-that-cried-silent-and-an-answer-stuck-on-how-it-cited</loc></url>
+  <url><loc>https://caliperforge.com/blog/36_yarn-targets-reach-install-and-each-fix-exposes-the-next-stop</loc></url>
+  <url><loc>https://caliperforge.com/blog/37_rails-kept-refusing-correct-work-and-four-of-the-causes-are-fixed</loc></url>
+  <url><loc>https://caliperforge.com/blog/38_stale-refusals-and-outgrown-checks-cost-the-day-s-rounds</loc></url>
+  <url><loc>https://caliperforge.com/blog/39_briefs-not-code-caused-most-of-the-day-s-refused-builds</loc></url>
+  <url><loc>https://caliperforge.com/blog/40_machine-faults-kept-refusing-sound-code</loc></url>
+  <url><loc>https://caliperforge.com/blog/41_a-killed-test-run-stops-counting-as-a-failed-one</loc></url>
+  <url><loc>https://caliperforge.com/blog/42_a-held-job-a-full-disk-and-slow-tests-stalled-builds-that-were-otherwise-sound</loc></url>
+  <url><loc>https://caliperforge.com/blog/43_the-tick-dropped-director-moves-and-two-rails-misread-what-they-checked</loc></url>
+  <url><loc>https://caliperforge.com/blog/44_bench-and-probe-runs-stalled-on-empty-submodules-a-hung-compiler-and-a-flaky-upstream-test</loc></url>
+  <url><loc>https://caliperforge.com/blog/45_checks-that-failed-before-any-code-ran-cost-the-day-most-of-its-builds</loc></url>
+  <url><loc>https://caliperforge.com/blog/46_a-job-that-built-nothing-was-posted-as-landed</loc></url>
+  <url><loc>https://caliperforge.com/blog/47_the-bench-cost-wall-stops-charging-the-machine-s-own-faults</loc></url>
+  <url><loc>https://caliperforge.com/blog/48_rulings-and-settings-went-unread-and-the-same-refusals-kept-repeating</loc></url>
+  <url><loc>https://caliperforge.com/blog/49_a-check-that-knew-one-way-to-build-flagged-work-that-was-already-done</loc></url>
+  <url><loc>https://caliperforge.com/blog/50_a-red-main-a-missing-chmod-and-a-fetch-job-that-never-fetched</loc></url>
+  <url><loc>https://caliperforge.com/blog/51_rulings-the-checks-couldn-t-read-and-a-sandbox-that-stopped-the-fuzzer</loc></url>
+  <url><loc>https://caliperforge.com/blog/52_held-plans-stopped-re-firing-and-the-empty-growth-packet-got-its-fix</loc></url>
+  <url><loc>https://caliperforge.com/blog/53_two-fixes-landed-while-a-weakened-test-check-refused-a-correct-job</loc></url>
+  <url><loc>https://caliperforge.com/blog/54_checks-that-watched-the-wrong-thing-and-the-fixes-that-taught-them-what-to-read</loc></url>
+  <url><loc>https://caliperforge.com/blog/55_an-audit-kept-refusing-a-step-the-brief-gave-to-someone-else</loc></url>
+  <url><loc>https://caliperforge.com/blog/56_a-push-that-undid-every-fold-kept-a-finished-fix-out-of-review</loc></url>
+  <url><loc>https://caliperforge.com/blog/57_build-work-stranded-on-the-research-lane-and-a-log-fix-that-has-not-yet-held</loc></url>
+  <url><loc>https://caliperforge.com/blog/58_checks-that-no-rebuild-could-ever-pass-held-three-plans-in-a-loop</loc></url>
+  <url><loc>https://caliperforge.com/blog/59_a-writer-s-note-an-off-limits-file-and-a-pr-body-nobody-could-edit-held-builds-back</loc></url>
+  <url><loc>https://caliperforge.com/blog/60_new-npm-pins-unlisted-deletions-and-a-tag-only-workflow-held-builds-back</loc></url>
+  <url><loc>https://caliperforge.com/blog/61_greptile-s-silence-on-our-forks-gets-a-cause-and-an-empty-credit-count-stops-reading-as-unused</loc></url>
+  <url><loc>https://caliperforge.com/blog/62_a-ruling-the-ratchet-overturned-and-a-sign-off-build-stopped-by-one-phrase</loc></url>
+  <url><loc>https://caliperforge.com/blog/63_a-host-that-fails-one-probe-now-gets-a-second-probe-before-the-failure-counts</loc></url>
+  <url><loc>https://caliperforge.com/blog/64_the-agent-driver-landed-late-after-a-prompt-overflow-then-needed-one-more-fix-to-plug-in</loc></url>
+  <url><loc>https://caliperforge.com/blog/65_the-solana-fuzzing-tools-landed-but-a-builder-is-still-refused-a-file-it-was-cleared-to-edit</loc></url>
+  <url><loc>https://caliperforge.com/blog/66_a-measurer-loop-a-stale-job-file-and-an-expired-login-held-the-day-s-runs</loc></url>
+  <url><loc>https://caliperforge.com/blog/67_euler-and-solana-builds-hit-one-new-blocker-after-each-fix</loc></url>
+  <url><loc>https://caliperforge.com/blog/68_a-fix-on-main-still-had-to-reach-the-builder-it-was-for</loc></url>
+  <url><loc>https://caliperforge.com/blog/69_submodules-blocked-builders-reviewers-and-measurers-all-day</loc></url>
 </urlset>
