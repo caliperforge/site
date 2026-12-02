@@ -11,27 +11,27 @@
     [
       "pre_review",
       "pass",
-      234878
+      237081
     ],
     [
       "pre_review",
       "refuse",
-      2940
+      2963
     ],
     [
       "review",
       "needs_ceo",
-      528
+      530
     ],
     [
       "review",
       "pass",
-      2862
+      2909
     ],
     [
       "review",
       "refuse",
-      414
+      418
     ],
     [
       "senior_review",
@@ -41,7 +41,7 @@
     [
       "senior_review",
       "pass",
-      2609
+      2653
     ],
     [
       "senior_review",
@@ -61,7 +61,7 @@
     [
       "ready",
       "pass",
-      5467
+      5547
     ],
     [
       "ready",

@@ -11,37 +11,37 @@
   "rows": [
     [
       "brief",
-      4258,
+      4324,
       null,
       "runs"
     ],
     [
       "build",
-      6315,
+      6408,
       null,
       "runs"
     ],
     [
       "rails",
-      237818,
-      2940,
+      240044,
+      2963,
       "verdicts"
     ],
     [
       "code review",
-      3804,
-      414,
+      3857,
+      418,
       "verdicts"
     ],
     [
       "senior review",
-      2762,
+      2806,
       148,
       "verdicts"
     ],
     [
       "ready",
-      5618,
+      5698,
       151,
       "verdicts"
     ],
@@ -53,7 +53,7 @@
     ],
     [
       "pushed",
-      1958,
+      1998,
       null,
       "deliverables"
     ]
