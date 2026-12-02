@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rulings and fixes that never reached the work they were meant for</title>
+<meta name="description" content="Two gate faults were fixed, but rulings copied forward, a digest that shifted under a long job, and a revision that never saw its ruling kept jobs stuck.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0f1c">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/caliper.css">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+
+<div class="cf-band--navy cf-band--measured">
+  <div class="cf-measure-grid" aria-hidden="true"></div>
+
+  <div class="cf-opstrip">
+    <div class="cf-opstrip__row">
+      <span class="cf-opstrip__operator">● OPERATOR OF RECORD · MICHAEL MOFFETT · accountable on every commit</span>
+      <span class="cf-opstrip__meta"><a href="mailto:michael@caliperforge.com">michael@caliperforge.com</a></span>
+    </div>
+  </div>
+
+  <nav class="cf-nav" aria-label="Primary">
+    <a class="cf-nav-brand" href="/"><span class="cf-mark" aria-hidden="true"></span>CaliperForge</a>
+    <div class="cf-nav-right">
+      <div class="cf-nav-links">
+        <a href="/blog/" class="is-current">Blog</a>
+        <a href="/what-we-caught">What we caught</a>
+        <a href="/engagements/">Engagements</a>
+        <a href="/roadmap/">Roadmap</a>
+        <a href="/papers">Papers</a>
+        <a href="https://github.com/caliperforge" rel="me">GitHub</a>
+      </div>
+      <a class="cf-cta-gold" href="mailto:michael@caliperforge.com?subject=Start%20an%20engagement">Start an engagement</a>
+    </div>
+  </nav>
+
+  <header class="cf-hero cf-hero--article">
+    <div class="cf-eyebrow cf-eyebrow--hero">BLOG · 2026-06-03 · MICHAEL MOFFETT</div>
+    
+<header class="post-head">
+<p class="eyebrow"><a href="/blog/">The log</a> · 30 November 2026</p>
+<h1>Rulings and fixes that never reached the work they were meant for</h1>
+<p class="post-lede">Two gate faults were fixed, but rulings copied forward, a digest that shifted under a long job, and a revision that never saw its ruling kept jobs stuck.</p>
+</header>
+<h2>A one-part split read as a bad title</h2>
+<p>A brief that split a measure-only job into one part was checked as an ordinary brief and refused because its title didn't match the ask's</p>
+<p>A refusal that names the wrong fault sends every rewrite after the wrong problem</p>
+<p>The brief gate now treats any output that opens as a split only as a split</p>
+<h2>Copied rulings brought back a second path</h2>
+<p>After the results-file fix held, briefs kept copying earlier rulings word for word, and one of them named the hold-backs data file, a path the job never writes, so each rewrite was refused again</p>
+<p>Copying a ruling verbatim also copies the fault it was correcting</p>
+<p>Partly: the path check now accepts a file that only a run writes when the brief lists it among its test cases; nothing yet stops copied rulings from bringing a path back</p>
+<h2>A builder prompt too long to start</h2>
+<p>Both builder runs on the job that hit it failed in seconds with zero tokens because the assembled prompt was over the context limit before the first turn</p>
+<p>When a prompt fails before turn one, the assembler is at fault, not the brief</p>
+<p>The prompt assembler was fixed and the job then landed</p>
+<h2>A ruling orphaned a finished long job</h2>
+<p>A ruling appended to the job's ticket changed its digest, so the log of a long job that had already exited was dropped, and the same refusal came back even after the fix landed</p>
+<p>A ruling that only rewords the answer must not invalidate work already run</p>
+<p>None yet: the job is held for the operator</p>
+<h2>A ruling the measuring seat never read</h2>
+<p>A one-line citation fix was written to the job's ticket, but the measuring seat doesn't read the ticket when it revises its answer, so it reran twice and repeated the same uncited sentence</p>
+<p>A ruling only works if it lands where the seat doing the work reads</p>
+<p>None yet: a ticket asks that the measuring seat's revision notes carry the ruling</p>
+</article>
+  </div>
+</main>
+
+<section class="cf-band--navy cf-band--measured">
+  <div class="cf-measure-grid" aria-hidden="true"></div>
+  <div class="cf-shell" style="padding-top:66px;padding-bottom:0;">
+    <footer class="cf-footer">
+      <div class="cf-footer__brand"><span class="cf-mark cf-mark--sm" aria-hidden="true"></span>CaliperForge, precision contributions, every time.</div>
+      <div class="cf-footer__meta">Operator of record: Michael Moffett · <a href="/ai-disclosure">AI policy</a></div>
+    </footer>
+  </div>
+</section>
+
+<script src="/caliper-data.js" defer></script>
+<script src="/caliper-motion.js" defer></script>
+</body>
+</html>
