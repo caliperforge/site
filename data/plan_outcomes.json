@@ -20,8 +20,13 @@
     ],
     [
       "comms",
+      "blocked_on_ceo",
+      1
+    ],
+    [
+      "comms",
       "done",
-      89
+      90
     ],
     [
       "comms",
@@ -31,12 +36,12 @@
     [
       "pr_path",
       "blocked_on_ceo",
-      8
+      11
     ],
     [
       "pr_path",
       "done",
-      2412
+      2435
     ],
     [
       "pr_path",
@@ -51,12 +56,17 @@
     [
       "research",
       "blocked_on_ceo",
-      1
+      2
     ],
     [
       "research",
       "done",
-      72
+      75
+    ],
+    [
+      "research",
+      "halted",
+      1
     ],
     [
       "research",
