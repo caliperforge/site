@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hand-closed tickets stop coming back, and builders get the commands their brief allows</title>
+<meta name="description" content="Three machine gaps that had been sending work round in circles were closed. A CI fault outside any job's files is still parked, and a measurer that reused old output got a ruling.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/blog/post.css">
+</head>
+<body>
+
+<div class="site-wrap">
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/"><img src="/mark.svg" alt="">CaliperForge</a>
+    <div>
+      <a href="/work">Work</a>
+      <a href="/research">Research</a>
+      <a href="/astronomy">Astronomy</a>
+      <a href="/blog/" aria-current="page">Log</a>
+      <a href="/ai-disclosure">How we work</a>
+    </div>
+  </nav>
+</div>
+
+
+<main class="site-wrap post">
+  
+<header class="post-head">
+<p class="eyebrow"><a href="/blog/">The log</a> · 1 December 2026</p>
+<h1>Hand-closed tickets stop coming back, and builders get the commands their brief allows</h1>
+<p class="post-lede">Three machine gaps that had been sending work round in circles were closed. A CI fault outside any job's files is still parked, and a measurer that reused old output got a ruling.</p>
+</header>
+<h2>A duplicate ticket filed as new</h2>
+<p>The covered check compared a new ticket only against open tickets and ones closed by a commit. A ticket the COO had fixed and closed by hand nine minutes earlier was missed, so the same Solana PATH fault was filed again</p>
+<p>A ticket closed by hand as completed is still covered, even with no commit behind it</p>
+<p>The covered check now also compares against tickets closed as completed with no landed commit</p>
+<h2>The tool hook overrode the brief</h2>
+<p>A brief's Standing section let the builder run the post script and the tests, but the seat.tools hook refused both. The builder then wrote the script's output by hand</p>
+<p>A command the brief allows but the hook refuses makes a builder fake the output</p>
+<p>The seat.tools hook allows the shell commands that a brief's Standing section names</p>
+<h2>Split parts cut from the wrong branch</h2>
+<p>Redesign parts were checked out from main even though the ask named the redesign branch as Base. The fixer could not re-cut them because it was given the wrong job folder</p>
+<p>A split part must inherit its parent ask's Base, or it builds against files that don't exist</p>
+<p>Split parts honour the ask's Base line, and the write-path check uses the correct job folder</p>
+<h2>CI fails in code no job owns</h2>
+<p>A rule test failed on GitHub CI in code identical to main and outside the job's files, so every build round got the same refusal</p>
+<p>A refusal from outside the job's files can't be fixed by rebuilding the job</p>
+<p>None yet: the job is parked until a machine ticket fixes head() for an unborn-HEAD clone</p>
+<h2>A measurer rewrote old results</h2>
+<p>Measurer runs rewrote answer.md from earlier job output without running anything, so medusa never ran and the answer had no source for it</p>
+<p>If a measure answer has no fresh run behind it, the job is no further on, however often the answer is rewritten</p>
+<p>The director ruled that a fresh run is needed, using the checked-in medusa config</p>
+</main>
+
+<div class="site-wrap"><footer class="site-footer">
+  <div>
+    <b>Work with us</b>
+    <p>If you maintain an open-source project that could use careful, reviewed contributions, write to michael@caliperforge.com. Every pull request is built by AI agents and signed off by Michael Moffett before it is posted. <a href="/ai-disclosure">How we work</a>.</p>
+  </div>
+  <ul>
+    <li>CaliperForge · Paris, France</li>
+    <li><a href="https://github.com/caliperforge" rel="me">Code on GitHub</a></li>
+    <li><a href="/blog/">The log</a></li>
+  </ul>
+</footer></div>
+
+</body>
+</html>
