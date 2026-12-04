@@ -228,9 +228,9 @@
       827,
       "feat(core): surfnet_setMint cheatcode with confidential-transfer config",
       "https://github.com/solana-foundation/surfpool/pull/827",
-      "open",
+      "merged",
       "2026-09-27",
-      null,
+      "2026-12-04",
       null,
       "Surfpool is where developers start their Solana journey."
     ],
@@ -418,6 +418,17 @@
       "merged",
       "2026-11-20",
       "2026-11-23",
+      null,
+      "Framework-agnostic Solana transaction signing with multiple backends. Unified trait interface, async-first design, and feature-gated compilation for minimal dependencies."
+    ],
+    [
+      "solana-foundation/solana-keychain",
+      375,
+      "feat(kotlin): shared core for remote signers",
+      "https://github.com/solana-foundation/solana-keychain/pull/375",
+      "open",
+      "2026-12-03",
+      null,
       null,
       "Framework-agnostic Solana transaction signing with multiple backends. Unified trait interface, async-first design, and feature-gated compilation for minimal dependencies."
     ]

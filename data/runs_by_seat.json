@@ -9,35 +9,35 @@
   "rows": [
     [
       "typescript_specialist",
-      5086
+      5195
     ],
     [
       "brief_writer",
-      4356
+      4465
     ],
     [
       "senior_review",
-      2942
+      3032
     ],
     [
       "director",
-      2319
+      2427
     ],
     [
       "code_quality",
-      1550
+      1583
     ],
     [
       "measurer",
-      1001
+      1083
     ],
     [
       "python_specialist",
-      528
+      577
     ],
     [
       "fixer",
-      318
+      331
     ],
     [
       "swift_specialist",
@@ -45,23 +45,23 @@
     ],
     [
       "rust_specialist",
-      258
-    ],
-    [
-      "researcher",
-      222
+      260
     ],
     [
       "writer",
-      214
+      227
+    ],
+    [
+      "researcher",
+      223
+    ],
+    [
+      "text_review",
+      213
     ],
     [
       "orchestrator",
       208
-    ],
-    [
-      "text_review",
-      202
     ],
     [
       "fetcher",
@@ -73,15 +73,15 @@
     ],
     [
       "web_specialist",
-      146
+      155
     ],
     [
       "design",
-      107
+      108
     ],
     [
       "kotlin_specialist",
-      87
+      97
     ],
     [
       "fizz_generator",
@@ -93,7 +93,7 @@
     ],
     [
       "blind_review",
-      55
+      56
     ],
     [
       "outside_specialist",
@@ -109,7 +109,7 @@
     ],
     [
       "growth_lead",
-      17
+      18
     ],
     [
       "ruby_specialist",
