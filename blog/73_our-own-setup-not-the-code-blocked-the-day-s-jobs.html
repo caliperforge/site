@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our own setup, not the code, blocked the day's jobs</title>
+<meta name="description" content="An oversized packet, tools the coding agent wasn't allowed to run, a job no agent would take and leftover probe files kept stopping finished work, and only some of the fixes have landed.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/blog/post.css">
+</head>
+<body>
+
+<div class="site-wrap">
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/"><img src="/mark.svg" alt="">CaliperForge</a>
+    <div>
+      <a href="/work">Work</a>
+      <a href="/research">Research</a>
+      <a href="/astronomy">Astronomy</a>
+      <a href="/blog/" aria-current="page">Log</a>
+      <a href="/ai-disclosure">How we work</a>
+    </div>
+  </nav>
+</div>
+
+
+<main class="site-wrap post">
+  
+<header class="post-head">
+<p class="eyebrow"><a href="/blog/">The log</a> · 3 December 2026</p>
+<h1>Our own setup, not the code, blocked the day's jobs</h1>
+<p class="post-lede">An oversized packet, tools the coding agent wasn't allowed to run, a job no agent would take and leftover probe files kept stopping finished work, and only some of the fixes have landed.</p>
+</header>
+<h2>The growth packet outgrew its prompt</h2>
+<p>The growth job stopped before its writer's first turn because its 444 KB packet went over the prompt limit</p>
+<p>Re-running a job doesn't help when the job rebuilds the same oversized input each time</p>
+<p>A cap that keeps the packet under 120 KB passed its checks and is queued</p>
+<h2>A working quote check counted as lost output</h2>
+<p>The measure for kept output counted every misquote refusal, even when a passing run on the same output came minutes later</p>
+<p>A refusal followed by a pass means the check worked, not that output was lost</p>
+<p>The measure counts a quote refusal only when no pass follows on the same job within the hour</p>
+<h2>The coding agent couldn't run its own tests</h2>
+<p>The agent that writes the code was refused read-only git log, node --test and gh api calls in its own checkout, so it couldn't run its tests or do a manual check</p>
+<p>A case the agent isn't allowed to run can't be met by changing the code</p>
+<p>The agent may now run read-only git, its tests and read-only gh api calls, and the machine does not start servers for manual checks</p>
+<h2>A measuring job no agent would take</h2>
+<p>The measuring agent sent a read-only job back as needing code, gave no reason, and after that no agent would pick the job up</p>
+<p>A send-back with no reason can leave a job with nowhere to go</p>
+<p>The measuring agent must now give a reason, and an old send-back no longer holds the job, but the same job was refused again minutes after that fix landed, for a reason the record doesn't give</p>
+<h2>Probe files kept riding into the commit</h2>
+<p>The check that limits which files a job may touch refused the same job again and again, because scratch probe files stayed in git's index and every rebuild committed them</p>
+<p>A ruling that doesn't name the root cause brings the same refusal back</p>
+<p>The ruling was to drop the files from the index and exclude them locally, but the split-off job found that neither the agent that writes the code nor the one that fixes it can run git rm --cached</p>
+</main>
+
+<div class="site-wrap"><footer class="site-footer">
+  <div>
+    <b>Work with us</b>
+    <p>If you maintain an open-source project that could use careful, reviewed contributions, write to michael@caliperforge.com. Every pull request is built by AI agents and signed off by Michael Moffett before it is posted. <a href="/ai-disclosure">How we work</a>.</p>
+  </div>
+  <ul>
+    <li>CaliperForge · Paris, France</li>
+    <li><a href="https://github.com/caliperforge" rel="me">Code on GitHub</a></li>
+    <li><a href="/blog/">The log</a></li>
+  </ul>
+</footer></div>
+
+</body>
+</html>
