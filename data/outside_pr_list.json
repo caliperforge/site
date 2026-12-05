@@ -431,6 +431,17 @@
       null,
       null,
       "Framework-agnostic Solana transaction signing with multiple backends. Unified trait interface, async-first design, and feature-gated compilation for minimal dependencies."
+    ],
+    [
+      "LedgerHQ/speculos",
+      701,
+      "Add tools/uhid-bridge.py: the APDU port as a USB HID Ledger device on Linux",
+      "https://github.com/LedgerHQ/speculos/pull/701",
+      "open",
+      "2026-12-04",
+      null,
+      null,
+      "Ledger device apps emulator"
     ]
   ],
   "definition": "Every pull request we opened outside caliperforge, from GitHub search, one row each: its repository, number, title and link, its state (merged, closed, approved when open with an approving review, else open), the UTC days it was opened and merged, the field of its repository, and the description the repository gives on GitHub.",
