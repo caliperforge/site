@@ -68,6 +68,14 @@ test('pr table collapses long groups', async () => {
   assert.match(html, /href="https:\/\/github.com\/samtools\/hts-specs\/pull\/874"/);
 });
 
+test('a pull request without a title renders as its number', () => {
+  const ctx = {};
+  vm.runInNewContext(source('prs.js'), ctx);
+  const html = ctx.CFPrs.table([{ repo: 'o/r', number: 7, title: null, url: 'https://github.com/o/r/pull/7', state: 'open', opened: '2026-12-01', merged: null, field: null, about: 'x' }]);
+  assert.match(html, /<a href="https:\/\/github.com\/o\/r\/pull\/7"><span>#7<\/span><\/a>/);
+  assert.equal(ctx.CFPrs.plain('fix(mpp): handle x'), 'Handle x');
+});
+
 test('weekly chart marks partial weeks', async () => {
   const els = load(ALL);
   await settle();
