@@ -17,7 +17,7 @@ var CFPrs = (function () {
 
   // Conventional-commit prefixes ("fix(mpp): ") mean nothing to a reader outside the repo.
   function plain(title) {
-    var t = title.replace(/^[a-z]+(\([^)]*\))?!?:\s*/i, '');
+    var t = (title || '').replace(/^[a-z]+(\([^)]*\))?!?:\s*/i, '');
     return t.charAt(0).toUpperCase() + t.slice(1);
   }
 
