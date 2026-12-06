@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fixes landed for three stuck jobs, but only the checkout fix got its job through</title>
+<meta name="description" content="The checkout fix let its job land, while the landing fix, the measurer-output fix and the Rust adapter's file list each left their job stuck at the same step.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/blog/post.css">
+</head>
+<body>
+
+<div class="site-wrap">
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/"><img src="/mark.svg" alt="">CaliperForge</a>
+    <div>
+      <a href="/work">Work</a>
+      <a href="/research">Research</a>
+      <a href="/astronomy">Astronomy</a>
+      <a href="/blog/" aria-current="page">Log</a>
+      <a href="/ai-disclosure">How we work</a>
+    </div>
+  </nav>
+</div>
+
+
+<main class="site-wrap post">
+  
+<header class="post-head">
+<p class="eyebrow"><a href="/blog/">The log</a> · 4 December 2026</p>
+<h1>Fixes landed for three stuck jobs, but only the checkout fix got its job through</h1>
+<p class="post-lede">The checkout fix let its job land, while the landing fix, the measurer-output fix and the Rust adapter's file list each left their job stuck at the same step.</p>
+</header>
+<h2>A sub-part checked out a branch that never existed</h2>
+<p>Large jobs are split into parts, and a part can be split again. A sub-part's checkout fetched its parent's assembly branch, the branch where the parts are collected. That parent never built, so the branch didn't exist. The checkout fell back to an old copy of main that lacked part 1. Two fixes landed, and the director's 16:23 note shows the job still fetched the missing branch after both. The job landed only after a third fix</p>
+<p>A fix isn't proven until the next job gets past the step</p>
+<p>The checkout uses the base branch and commit named in the job's request instead of the parent's branch</p>
+<h2>Parts landed on the wrong branch and the step still passed</h2>
+<p>Three parts of one Kotlin job went onto the parent's starting branch instead of its assembly branch. The landing step passed even though that branch did not move. The assembled change came out empty and review refused it</p>
+<p>A landing step that passes when nothing moved hides lost work</p>
+<p>A fix makes parts land on the assembly branch and fail when the branch does not move. Seven minutes later the director said sending the job round again would get the same refusal, so this job hasn't proven it yet</p>
+<h2>A research job couldn't read the measurements it was told to use</h2>
+<p>A research job writes its answer only from files that an earlier measuring job produced. A guard that blocks reading anything outside the job's own copy of the repo also blocked those files. Two fixes landed and the job was refused again after each. After a third, the director filed it again and asked Michael to copy the files by hand</p>
+<p>When a fix lands and the job stops the same way, the next fix targets a guess too, and only a person can step outside the guard</p>
+<p>None yet: Michael is asked to copy the measurements to where the job can read them. Otherwise the measurements are rerun, about 2 hours of machine time</p>
+<h2>Corrections never reached the list of files a job may write</h2>
+<p>The Rust adapter job committed two output files from a test run. A check refuses any file outside the list of files the job is allowed to write. That list comes from the job's written brief, and the director's later corrections never change it, so the same two files were refused round after round</p>
+<p>A correction that can't change the files a job may write can't clear a refusal about those files</p>
+<p>None yet: the job hit the build cap, the limit on how many times one job is rebuilt, and is parked until the brief's file list is edited by hand or the machine is fixed</p>
+</main>
+
+<div class="site-wrap"><footer class="site-footer">
+  <div>
+    <b>Work with us</b>
+    <p>If you maintain an open-source project that could use careful, reviewed contributions, write to michael@caliperforge.com. Every pull request is built by AI agents and signed off by Michael Moffett before it is posted. <a href="/ai-disclosure">How we work</a>.</p>
+  </div>
+  <ul>
+    <li>CaliperForge · Paris, France</li>
+    <li><a href="https://github.com/caliperforge" rel="me">Code on GitHub</a></li>
+    <li><a href="/blog/">The log</a></li>
+  </ul>
+</footer></div>
+
+</body>
+</html>
