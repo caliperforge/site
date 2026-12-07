@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One merge fault took three fixes, and builder seats lacked their languages' tools</title>
+<meta name="description" content="The batch step needed three fixes to stop merging into the wrong branch, the non-Go adapters waited for seats that could run them, and a fuzz-rig board came back broken at 0 tokens.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/blog/post.css">
+</head>
+<body>
+
+<div class="site-wrap">
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/"><img src="/mark.svg" alt="">CaliperForge</a>
+    <div>
+      <a href="/work">Work</a>
+      <a href="/research">Research</a>
+      <a href="/astronomy">Astronomy</a>
+      <a href="/blog/" aria-current="page">Log</a>
+      <a href="/ai-disclosure">How we work</a>
+    </div>
+  </nav>
+</div>
+
+
+<main class="site-wrap post">
+  
+<header class="post-head">
+<p class="eyebrow"><a href="/blog/">The log</a> · 5 December 2026</p>
+<h1>One merge fault took three fixes, and builder seats lacked their languages' tools</h1>
+<p class="post-lede">The batch step needed three fixes to stop merging into the wrong branch, the non-Go adapters waited for seats that could run them, and a fuzz-rig board came back broken at 0 tokens.</p>
+</header>
+<h2>Three fixes for one merge fault</h2>
+<p>The batch step merged a split plan's parts into the ask's Base branch instead of its assembly branch, and three separate fixes landed for that same fault</p>
+<p>A fault that comes back after its fix needs its cause found, not one more ticket</p>
+<p>The step that files fixes for stuck jobs files no third fix once a plan family already has two landed</p>
+<h2>Adapters stuck on their seats' tools</h2>
+<p>The Python adapter's seat allowed only Go commands, the TypeScript adapter's seat never installed its npm packages, and the Kotlin seat allowed only gradle and ./gradlew and had no Java runtime</p>
+<p>A builder seat needs the commands, packages and runtime of the language it builds</p>
+<p>Each seat now gets its language's tools, and the Kotlin lane has a Gradle gate</p>
+<h2>No push to an outside PR without approval</h2>
+<p>Nothing stopped the machine from pushing to a branch that heads a live upstream PR</p>
+<p>A push to someone else's open PR needs a person to approve it first</p>
+<p>Every push now checks for a CEO approval row first</p>
+<h2>Files the machine refused to write</h2>
+<p>Two jobs' lists of files named gradlew and a workflow file: the brief check refused gradlew and the builder seat refused the workflow file</p>
+<p>A file the job names must pass every check that sits between the brief and the write</p>
+<p>The Files check accepts a file with no extension, and seat write paths allow workflow files a ruling names</p>
+<h2>A board broken at 0 tokens</h2>
+<p>The first ours board run failed 32 of 123 score jobs and saved every ours row as broken at 0 tokens</p>
+<p>A row saved at 0 tokens is a failed generator call, not a cheap one</p>
+<p>The fuzz-rig fix for the failed jobs and the zero rows landed</p>
+</main>
+
+<div class="site-wrap"><footer class="site-footer">
+  <div>
+    <b>Work with us</b>
+    <p>If you maintain an open-source project that could use careful, reviewed contributions, write to michael@caliperforge.com. Every pull request is built by AI agents and signed off by Michael Moffett before it is posted. <a href="/ai-disclosure">How we work</a>.</p>
+  </div>
+  <ul>
+    <li>CaliperForge · Paris, France</li>
+    <li><a href="https://github.com/caliperforge" rel="me">Code on GitHub</a></li>
+    <li><a href="/blog/">The log</a></li>
+  </ul>
+</footer></div>
+
+</body>
+</html>
