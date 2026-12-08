@@ -21,7 +21,7 @@
     [
       "comms",
       "done",
-      98
+      99
     ],
     [
       "comms",
@@ -31,12 +31,12 @@
     [
       "pr_path",
       "blocked_on_ceo",
-      13
+      12
     ],
     [
       "pr_path",
       "done",
-      2638
+      2665
     ],
     [
       "pr_path",
@@ -51,12 +51,12 @@
     [
       "research",
       "blocked_on_ceo",
-      3
+      2
     ],
     [
       "research",
       "done",
-      97
+      103
     ],
     [
       "research",
@@ -66,7 +66,7 @@
     [
       "research",
       "refused",
-      19
+      20
     ]
   ],
   "definition": "Every plan, counted by its template and the state it is in now.",

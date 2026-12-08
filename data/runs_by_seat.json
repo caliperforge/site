@@ -9,35 +9,35 @@
   "rows": [
     [
       "typescript_specialist",
-      5404
+      5439
     ],
     [
       "brief_writer",
-      4677
+      4705
     ],
     [
       "senior_review",
-      3234
+      3278
     ],
     [
       "director",
-      2632
+      2652
     ],
     [
       "code_quality",
-      1635
+      1650
     ],
     [
       "measurer",
-      1239
+      1262
     ],
     [
       "python_specialist",
-      623
+      633
     ],
     [
       "fixer",
-      347
+      349
     ],
     [
       "swift_specialist",
@@ -49,15 +49,15 @@
     ],
     [
       "writer",
-      239
+      249
     ],
     [
       "researcher",
-      236
+      244
     ],
     [
       "text_review",
-      224
+      233
     ],
     [
       "orchestrator",
@@ -105,7 +105,7 @@
     ],
     [
       "go_specialist",
-      22
+      31
     ],
     [
       "growth_lead",
