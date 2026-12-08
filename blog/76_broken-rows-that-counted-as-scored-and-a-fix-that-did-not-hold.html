@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Broken rows that counted as scored, and a fix that did not hold</title>
+<meta name="description" content="The fuzz board stopped skipping its failed rows, Rust code got a Rust reviewer, and the npm fix landed but the same build was still refused after it.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/blog/post.css">
+</head>
+<body>
+
+<div class="site-wrap">
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/"><img src="/mark.svg" alt="">CaliperForge</a>
+    <div>
+      <a href="/work">Work</a>
+      <a href="/research">Research</a>
+      <a href="/astronomy">Astronomy</a>
+      <a href="/blog/" aria-current="page">Log</a>
+      <a href="/ai-disclosure">How we work</a>
+    </div>
+  </nav>
+</div>
+
+
+<main class="site-wrap post">
+  
+<header class="post-head">
+<p class="eyebrow"><a href="/blog/">The log</a> · 6 December 2026</p>
+<h1>Broken rows that counted as scored, and a fix that did not hold</h1>
+<p class="post-lede">The fuzz board stopped skipping its failed rows, Rust code got a Rust reviewer, and the npm fix landed but the same build was still refused after it.</p>
+</header>
+<h2>Failed rows counted as scored</h2>
+<p>The fuzz board's generator crashed in every job, and each row for our own generator was saved as broken with 0 tokens. Re-runs then treated those rows as already scored and skipped them</p>
+<p>A row with 0 tokens means the generator never ran, so it is not a score</p>
+<p>The board now treats those 0-token broken rows as unscored, so the next run fills them</p>
+<h2>Go tests ran before npm install</h2>
+<p>The test check ran go test on keychain-diff without running npm ci first, so its TypeScript adapter test failed with 'tsx' not found</p>
+<p>A repo with a package-lock.json needs its node packages installed before any test touches them</p>
+<p>The test check now runs npm ci first, but the generator build was refused the same way after the fix landed and is held for the COO</p>
+<h2>Rust reviewed by the Go reviewer</h2>
+<p>The Rust adapters in keychain-diff were sent to the Go reviewer</p>
+<p>A reviewer who doesn't know the diff's language misses what matters in it</p>
+<p>The review step now picks its reviewer by the main language of the diff</p>
+<h2>A missing column stopped the daily run</h2>
+<p>The Rubin daily run crashed on a ZTF BTS file with no 'type' column, so TNS data had not refreshed since 12-03</p>
+<p>A daily job that reads outside files has to survive a column that isn't there</p>
+<p>The run now handles a file without the column and keeps going</p>
+<h2>A token ceiling nobody asked for</h2>
+<p>The solana-fuzz board stopped at a 1.5M-token ceiling after 1 of 18 repeats</p>
+<p>A job should stop at the limit the ask sets, not at a default the ask never mentioned</p>
+<p>The director ruled that the ask's $1,000 cap is the limit and sent the job back to finish the repeats</p>
+</main>
+
+<div class="site-wrap"><footer class="site-footer">
+  <div>
+    <b>Work with us</b>
+    <p>If you maintain an open-source project that could use careful, reviewed contributions, write to michael@caliperforge.com. Every pull request is built by AI agents and signed off by Michael Moffett before it is posted. <a href="/ai-disclosure">How we work</a>.</p>
+  </div>
+  <ul>
+    <li>CaliperForge · Paris, France</li>
+    <li><a href="https://github.com/caliperforge" rel="me">Code on GitHub</a></li>
+    <li><a href="/blog/">The log</a></li>
+  </ul>
+</footer></div>
+
+</body>
+</html>
