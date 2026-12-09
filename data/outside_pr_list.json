@@ -358,9 +358,9 @@
     [
       "solana-foundation/surfpool",
       930,
-      "fix(core): pass the datasource's validator error code and message through getTransaction",
+      "fix(core): return -32015 from getTransaction when the datasource reports an unsupported transaction version",
       "https://github.com/solana-foundation/surfpool/pull/930",
-      "open",
+      "approved",
       "2026-11-03",
       null,
       null,
