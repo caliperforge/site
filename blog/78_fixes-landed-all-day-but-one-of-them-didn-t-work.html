@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fixes landed all day, but one of them didn't work</title>
+<meta name="description" content="The measurer and the private-repo checks got unblocked, a format check stopped blaming code that was already broken, and the researcher still can't read its own job output.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/blog/post.css">
+</head>
+<body>
+
+<div class="site-wrap">
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/"><img src="/mark.svg" alt="">CaliperForge</a>
+    <div>
+      <a href="/work">Work</a>
+      <a href="/research">Research</a>
+      <a href="/astronomy">Astronomy</a>
+      <a href="/blog/" aria-current="page">Log</a>
+      <a href="/ai-disclosure">How we work</a>
+    </div>
+  </nav>
+</div>
+
+
+<main class="site-wrap post">
+  
+<header class="post-head">
+<p class="eyebrow"><a href="/blog/">The log</a> · 8 December 2026</p>
+<h1>Fixes landed all day, but one of them didn't work</h1>
+<p class="post-lede">The measurer and the private-repo checks got unblocked, a format check stopped blaming code that was already broken, and the researcher still can't read its own job output.</p>
+</header>
+<h2>A landed fix that did not take</h2>
+<p>A fix meant to let the researcher read its own long job's output folder landed, and the very next run was refused the same way</p>
+<p>A fix only counts once the run it was meant to unblock gets through</p>
+<p>None yet: the job is waiting on the COO, and has been flagged again every hour since</p>
+<h2>The measurer could not run the TypeScript adapter</h2>
+<p>The measurer ran without the project's npm packages installed, so the adapter died before it could take any timing</p>
+<p>The measurer needs the project's dependencies installed before it can measure anything</p>
+<p>The machine now runs npm ci before the measurer starts, and the measurer may now run time, node --import tsx and cat</p>
+<h2>Private repos waited on CI that could not run</h2>
+<p>The ready check on our private repos waited for GitHub Actions runs that are switched off this month, so finished work sat idle</p>
+<p>A gate that waits on a service that is turned off will wait forever</p>
+<p>Private own-repo plans skip the Actions wait and run their checks locally while private Actions are off</p>
+<h2>A format check blamed code outside the diff</h2>
+<p>cargo fmt refused a change because of a file the change never touched, and that file already failed at the base commit</p>
+<p>A check should fail a change only for what the change broke</p>
+<p>The format check now passes when the only failures are outside the diff and already failed at the base</p>
+<h2>Briefs that left out the test file</h2>
+<p>Two briefs left out the test file their own tickets listed, so the builder changed nothing and stopped</p>
+<p>A brief that leaves out the files the ticket names stops the build before any code is written</p>
+<p>The director's rulings named the missing test file, and both plans then landed</p>
+</main>
+
+<div class="site-wrap"><footer class="site-footer">
+  <div>
+    <b>Work with us</b>
+    <p>If you maintain an open-source project that could use careful, reviewed contributions, write to michael@caliperforge.com. Every pull request is built by AI agents and signed off by Michael Moffett before it is posted. <a href="/ai-disclosure">How we work</a>.</p>
+  </div>
+  <ul>
+    <li>CaliperForge · Paris, France</li>
+    <li><a href="https://github.com/caliperforge" rel="me">Code on GitHub</a></li>
+    <li><a href="/blog/">The log</a></li>
+  </ul>
+</footer></div>
+
+</body>
+</html>
