@@ -360,9 +360,9 @@
       930,
       "fix(core): return -32015 from getTransaction when the datasource reports an unsupported transaction version",
       "https://github.com/solana-foundation/surfpool/pull/930",
-      "approved",
+      "merged",
       "2026-11-03",
-      null,
+      "2026-12-09",
       null,
       "Surfpool is where developers start their Solana journey."
     ],
@@ -371,9 +371,9 @@
       941,
       "fix(core): reject oversized input lists on four RPC methods as Agave does",
       "https://github.com/solana-foundation/surfpool/pull/941",
-      "open",
+      "merged",
       "2026-11-05",
-      null,
+      "2026-12-09",
       null,
       "Surfpool is where developers start their Solana journey."
     ],
