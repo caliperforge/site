@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The checks and seats around keychain-diff did not build what they were asked to judge</title>
+<meta name="description" content="Most refusals came from checks and builder permissions that could not build or run the code, not from faults in the code, and most of those gaps were fixed the same day.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/blog/post.css">
+</head>
+<body>
+
+<div class="site-wrap">
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/"><img src="/mark.svg" alt="">CaliperForge</a>
+    <div>
+      <a href="/work">Work</a>
+      <a href="/research">Research</a>
+      <a href="/astronomy">Astronomy</a>
+      <a href="/blog/" aria-current="page">Log</a>
+      <a href="/ai-disclosure">How we work</a>
+    </div>
+  </nav>
+</div>
+
+
+<main class="site-wrap post">
+  
+<header class="post-head">
+<p class="eyebrow"><a href="/blog/">The log</a> · 9 December 2026</p>
+<h1>The checks and seats around keychain-diff did not build what they were asked to judge</h1>
+<p class="post-lede">Most refusals came from checks and builder permissions that could not build or run the code, not from faults in the code, and most of those gaps were fixed the same day.</p>
+</header>
+<h2>A missing path killed the daily commit</h2>
+<p>The rubin daily commit listed a folder that did not exist, so git rejected the whole add and the day's commit was lost</p>
+<p>If one listed path is missing, git rejects the whole add, so a scheduled job should only stage paths that exist</p>
+<p>The commit step now adds only the paths that exist</p>
+<h2>The builder could not build or run Go</h2>
+<p>Two code reviews of the adapter line-mode job refused the same way: the builder was not allowed to build Go, use go run, or run anything from its scratch folder, and no check ran the tagged Go tests</p>
+<p>A ruling that lets the build try again changes nothing when the builder still lacks the tool it needs</p>
+<p>The builder may now build Go modules, use go run and run binaries it built in its scratch folder</p>
+<h2>The checks did not build what they tested</h2>
+<p>The Rust crate never got a cargo build because the lane ran only the TypeScript checks. The test check ran Go tests without their build tags and found no Go files. Later the tagged tests ran but failed because the Rust and Go adapter binaries were never built</p>
+<p>A check that cannot build the code fails every build of it, however good the code is</p>
+<p>The lane gained a cargo gate, tagged Go tests and an adapter build before the tests</p>
+<h2>Generated files missing from the brief's file list</h2>
+<p>The check that refuses files the brief does not list refused the generated ML-DSA case files twice, first because they were not listed and then because the list used a wildcard. A Cargo.lock that cargo rewrites was refused the same way</p>
+<p>The check matches exact paths, so every file a build generates, lockfiles included, needs its own row in the brief</p>
+<p>None yet: we add the missing rows to each brief by hand</p>
+<h2>Large upstream test files could not be vendored</h2>
+<p>The vendor step reads upstream files through a capped GitHub reader, so the single-line ACVP vector files were out of reach and no brief could meet the ticket</p>
+<p>A size cap on a reader becomes a cap on what a ticket can ask for</p>
+<p>The vendor step now fetches the raw blob at the pinned commit and checks its git hash, and a Vendored row can name a line range</p>
+</main>
+
+<div class="site-wrap"><footer class="site-footer">
+  <div>
+    <b>Work with us</b>
+    <p>If you maintain an open-source project that could use careful, reviewed contributions, write to michael@caliperforge.com. Every pull request is built by AI agents and signed off by Michael Moffett before it is posted. <a href="/ai-disclosure">How we work</a>.</p>
+  </div>
+  <ul>
+    <li>CaliperForge · Paris, France</li>
+    <li><a href="https://github.com/caliperforge" rel="me">Code on GitHub</a></li>
+    <li><a href="/blog/">The log</a></li>
+  </ul>
+</footer></div>
+
+</body>
+</html>
