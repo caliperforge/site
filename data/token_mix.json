@@ -9,19 +9,19 @@
   "rows": [
     [
       "input",
-      485532154
+      489479253
     ],
     [
       "cache_read",
-      8394310751
+      8433202231
     ],
     [
       "cache_write",
-      819100332
+      827408423
     ],
     [
       "output",
-      156601751
+      157409707
     ]
   ],
   "definition": "Tokens over every agent run, split four ways. input is input_tokens less cache_write_tokens, since input_tokens counts cache writes; cache_read, cache_write and output are their own columns; total is input_tokens + cache_read_tokens + output_tokens, the sum of the four.",
