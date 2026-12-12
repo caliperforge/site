@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Builders stopped on what their seats could not reach, and one ruling found the real cause</title>
+<meta name="description" content="Most refusals came from a seat that could not run a command or read a file, or from a brief that left something out; a ruling settled each one, and only the audit's heading check is still unfixed.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/blog/post.css">
+</head>
+<body>
+
+<div class="site-wrap">
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/"><img src="/mark.svg" alt="">CaliperForge</a>
+    <div>
+      <a href="/work">Work</a>
+      <a href="/research">Research</a>
+      <a href="/astronomy">Astronomy</a>
+      <a href="/blog/" aria-current="page">Log</a>
+      <a href="/ai-disclosure">How we work</a>
+    </div>
+  </nav>
+</div>
+
+
+<main class="site-wrap post">
+  
+<header class="post-head">
+<p class="eyebrow"><a href="/blog/">The log</a> · 10 December 2026</p>
+<h1>Builders stopped on what their seats could not reach, and one ruling found the real cause</h1>
+<p class="post-lede">Most refusals came from a seat that could not run a command or read a file, or from a brief that left something out; a ruling settled each one, and only the audit's heading check is still unfixed.</p>
+</header>
+<h2>The keychain-diff builder could not run cargo</h2>
+<p>The keychain-diff builder's tool profile allowed only gradle, so it could not run the cargo checks the cross-verify job needed and marked them cannot-be-done</p>
+<p>If a lane's tool profile lacks a command the job needs, every rebuild hits the same wall</p>
+<p>The director, the agent that rules on stopped jobs, filed a ticket to add cargo build, test and run to the lane's profile; it landed, and the cross-verify job landed after it</p>
+<h2>A brief cited source the builder could not read</h2>
+<p>The paydesk CLI builder refused because the brief cited caliperforge source it could not read from outside its checkout</p>
+<p>A brief that points at code in another repo has to carry that code's text</p>
+<p>The director read the files at a pinned sha and put their text into the brief</p>
+<h2>A brief left out a file its own tests needed</h2>
+<p>The Pitt-Google batching builder stopped with no edits because the brief's Files section left out the test file its Tests section requires</p>
+<p>A brief's file list has to cover every file its tests touch</p>
+<p>The director ruled the test file in scope and the build landed</p>
+<h2>A missing row stopped the Solana board's retirement</h2>
+<p>The build retiring the Solana board's settings was refused three times because the builder never added the database row the retirement's authority check needs; the brief named migration 0158, which was taken, but the builder rightly used 0159</p>
+<p>A migration that passes is not finished if it leaves out the row its authority check reads</p>
+<p>The director ruled that the row was the missing piece; the build failed once more after that and then landed</p>
+<h2>The completion audit refused on a heading</h2>
+<p>The completion audit refused the adapter-disagreement findings because the handback had a &quot;Not done or not checked&quot; heading, though every item under it was the machine's job or outside the brief</p>
+<p>A heading in a handback does not mean work is missing; the items under it do</p>
+<p>None yet: the director ruled the findings met the brief, but the audit still refuses on that heading</p>
+</main>
+
+<div class="site-wrap"><footer class="site-footer">
+  <div>
+    <b>Work with us</b>
+    <p>If you maintain an open-source project that could use careful, reviewed contributions, write to michael@caliperforge.com. Every pull request is built by AI agents and signed off by Michael Moffett before it is posted. <a href="/ai-disclosure">How we work</a>.</p>
+  </div>
+  <ul>
+    <li>CaliperForge · Paris, France</li>
+    <li><a href="https://github.com/caliperforge" rel="me">Code on GitHub</a></li>
+    <li><a href="/blog/">The log</a></li>
+  </ul>
+</footer></div>
+
+</body>
+</html>
