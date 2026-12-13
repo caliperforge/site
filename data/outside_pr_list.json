@@ -442,6 +442,17 @@
       null,
       null,
       "Ledger device apps emulator"
+    ],
+    [
+      "solana-foundation/solana-keychain",
+      392,
+      "feat(rust): sign AWS KMS PQC messages over 4,096 bytes with EXTERNAL_MU",
+      "https://github.com/solana-foundation/solana-keychain/pull/392",
+      "open",
+      "2026-12-12",
+      null,
+      null,
+      "Framework-agnostic Solana transaction signing with multiple backends. Unified trait interface, async-first design, and feature-gated compilation for minimal dependencies."
     ]
   ],
   "definition": "Every pull request we opened outside caliperforge, from GitHub search, one row each: its repository, number, title and link, its state (merged, closed, approved when open with an approving review, else open), the UTC days it was opened and merged, the field of its repository, and the description the repository gives on GitHub.",
