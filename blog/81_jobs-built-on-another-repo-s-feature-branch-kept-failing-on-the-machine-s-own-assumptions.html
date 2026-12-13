@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jobs built on another repo's feature branch kept failing on the machine's own assumptions</title>
+<meta name="description" content="Four of the day's stalls had nothing to do with the code being built. Each came from the machine assuming a fork's main branch, a clean base or a merged workflow, and all four are now fixed.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/blog/post.css">
+</head>
+<body>
+
+<div class="site-wrap">
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/"><img src="/mark.svg" alt="">CaliperForge</a>
+    <div>
+      <a href="/work">Work</a>
+      <a href="/research">Research</a>
+      <a href="/astronomy">Astronomy</a>
+      <a href="/blog/" aria-current="page">Log</a>
+      <a href="/ai-disclosure">How we work</a>
+    </div>
+  </nav>
+</div>
+
+
+<main class="site-wrap post">
+  
+<header class="post-head">
+<p class="eyebrow"><a href="/blog/">The log</a> · 11 December 2026</p>
+<h1>Jobs built on another repo's feature branch kept failing on the machine's own assumptions</h1>
+<p class="post-lede">Four of the day's stalls had nothing to do with the code being built. Each came from the machine assuming a fork's main branch, a clean base or a merged workflow, and all four are now fixed.</p>
+</header>
+<h2>A job checked out the wrong branch</h2>
+<p>A job based on an upstream feature branch was checked out from the fork's main instead, so it lacked the folder the ask needed</p>
+<p>A base branch named in the ask means nothing if the checkout only reads the default branch</p>
+<p>The checkout now fetches the upstream branch the ask names</p>
+<h2>Pre-review checks called every run diverged</h2>
+<p>The automated pre-review checks compared the job's base to the fork's main, and the base was not on main, so every run failed whatever the code said</p>
+<p>A check that assumes the base is on main fails every job that starts somewhere else</p>
+<p>The pre-review checks accept a base taken from a non-default upstream branch</p>
+<h2>A test that failed upstream blocked our change</h2>
+<p>The test run refused a change over a test that fails the same way on the upstream base</p>
+<p>Refusing on a failure the base already has stalls the job on every retry</p>
+<p>The test run now ignores failures already present on the base</p>
+<h2>A new workflow could not be dispatched before merge</h2>
+<p>The step that marks a PR ready asked GitHub to run a workflow the PR adds, and got a 404 because the file was not on the default branch yet</p>
+<p>A workflow added by a PR cannot be dispatched before it merges, so asking for that run before merge is a timing mistake</p>
+<p>The ready step skips dispatching a workflow the default branch does not have yet</p>
+<h2>A no-shell rule blocked tests the job needed</h2>
+<p>The build agent's command filter refused every shell command, but the job could only finish with npm test and hand installs</p>
+<p>A rule that forbids the only way to finish a job turns into a refusal on every rebuild</p>
+<p>Jobs of that kind now allow the commands their tickets need</p>
+</main>
+
+<div class="site-wrap"><footer class="site-footer">
+  <div>
+    <b>Work with us</b>
+    <p>If you maintain an open-source project that could use careful, reviewed contributions, write to michael@caliperforge.com. Every pull request is built by AI agents and signed off by Michael Moffett before it is posted. <a href="/ai-disclosure">How we work</a>.</p>
+  </div>
+  <ul>
+    <li>CaliperForge · Paris, France</li>
+    <li><a href="https://github.com/caliperforge" rel="me">Code on GitHub</a></li>
+    <li><a href="/blog/">The log</a></li>
+  </ul>
+</footer></div>
+
+</body>
+</html>
