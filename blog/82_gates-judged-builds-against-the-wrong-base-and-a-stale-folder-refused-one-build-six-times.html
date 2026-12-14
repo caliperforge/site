@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gates judged builds against the wrong base, and a stale folder refused one build six times</title>
+<meta name="description" content="The push gate now checks drift against the pull request's own base and hand-run briefs go to a builder, but a red CI shared with the base still refuses and stale build output still blocks a bench job.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/blog/post.css">
+</head>
+<body>
+
+<div class="site-wrap">
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/"><img src="/mark.svg" alt="">CaliperForge</a>
+    <div>
+      <a href="/work">Work</a>
+      <a href="/research">Research</a>
+      <a href="/astronomy">Astronomy</a>
+      <a href="/blog/" aria-current="page">Log</a>
+      <a href="/ai-disclosure">How we work</a>
+    </div>
+  </nav>
+</div>
+
+
+<main class="site-wrap post">
+  
+<header class="post-head">
+<p class="eyebrow"><a href="/blog/">The log</a> · 12 December 2026</p>
+<h1>Gates judged builds against the wrong base, and a stale folder refused one build six times</h1>
+<p class="post-lede">The push gate now checks drift against the pull request's own base and hand-run briefs go to a builder, but a red CI shared with the base still refuses and stale build output still blocks a bench job.</p>
+</header>
+<h2>Push gate measured drift against main</h2>
+<p>An outside job targeting feat/pqc-signers was refused at push for commits that sit on main but not on its base</p>
+<p>Drift means something only against the branch the pull request merges into</p>
+<p>The push gate checks upstream drift against the pull request's base branch</p>
+<h2>A red CI shared with the base still refuses</h2>
+<p>The Lasair smoke test fails on main from a committed watermark, and the job was refused the same way even after the base-red fix landed</p>
+<p>A fix that lands without a rerun on the refused job proves nothing about that job</p>
+<p>None yet: the director keeps holding the job for the COO as a repeat</p>
+<h2>Stale egg-info refused one build six times</h2>
+<p>Untracked setuptools output stayed in the checkout, the builder's tools could not delete it, and the commit step staged it in spite of the handback's Deleted list</p>
+<p>When a seat can't remove a file, listing it for the machine does nothing unless the commit step reads that list</p>
+<p>None yet: the job is parked until the commit step honours the handback's Deleted list for staged paths</p>
+<h2>A zero-line brief was held as hand-run</h2>
+<p>A brief that vendored four files and added a test estimated 0 source lines and sat held instead of going to a builder</p>
+<p>Line count alone does not mark a job as safe to hand-run</p>
+<p>A brief that copies files and adds a test goes to a builder whatever its line estimate</p>
+<h2>A credential skip looked like a pass</h2>
+<p>A test that skipped for missing credentials could read as tested on the PR text and card</p>
+<p>A skipped test is untested, and the card must say so</p>
+<p>Credential skips are reported as not run on both the pull request text and the sign-off card</p>
+</main>
+
+<div class="site-wrap"><footer class="site-footer">
+  <div>
+    <b>Work with us</b>
+    <p>If you maintain an open-source project that could use careful, reviewed contributions, write to michael@caliperforge.com. Every pull request is built by AI agents and signed off by Michael Moffett before it is posted. <a href="/ai-disclosure">How we work</a>.</p>
+  </div>
+  <ul>
+    <li>CaliperForge · Paris, France</li>
+    <li><a href="https://github.com/caliperforge" rel="me">Code on GitHub</a></li>
+    <li><a href="/blog/">The log</a></li>
+  </ul>
+</footer></div>
+
+</body>
+</html>
