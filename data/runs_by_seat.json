@@ -9,23 +9,23 @@
   "rows": [
     [
       "typescript_specialist",
-      5756
+      5841
     ],
     [
       "brief_writer",
-      4937
+      4993
     ],
     [
       "senior_review",
-      3455
+      3494
     ],
     [
       "director",
-      2817
+      2857
     ],
     [
       "code_quality",
-      1704
+      1718
     ],
     [
       "measurer",
@@ -33,27 +33,27 @@
     ],
     [
       "python_specialist",
-      680
+      695
     ],
     [
       "fixer",
-      364
+      366
+    ],
+    [
+      "rust_specialist",
+      289
     ],
     [
       "swift_specialist",
       286
     ],
     [
-      "rust_specialist",
-      285
-    ],
-    [
       "writer",
-      267
+      270
     ],
     [
       "text_review",
-      250
+      253
     ],
     [
       "researcher",
@@ -77,7 +77,7 @@
     ],
     [
       "kotlin_specialist",
-      140
+      142
     ],
     [
       "design",
@@ -97,7 +97,7 @@
     ],
     [
       "go_specialist",
-      46
+      49
     ],
     [
       "outside_specialist",
