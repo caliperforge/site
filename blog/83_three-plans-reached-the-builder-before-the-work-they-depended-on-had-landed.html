@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three plans reached the builder before the work they depended on had landed</title>
+<meta name="description" content="The day fixed the dependency gate, the weakened-test drift check, the Greptile silence call and the commit step's deletions; one fix is still held after its CI check refused it again.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/blog/post.css">
+</head>
+<body>
+
+<div class="site-wrap">
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/"><img src="/mark.svg" alt="">CaliperForge</a>
+    <div>
+      <a href="/work">Work</a>
+      <a href="/research">Research</a>
+      <a href="/astronomy">Astronomy</a>
+      <a href="/blog/" aria-current="page">Log</a>
+      <a href="/ai-disclosure">How we work</a>
+    </div>
+  </nav>
+</div>
+
+
+<main class="site-wrap post">
+  
+<header class="post-head">
+<p class="eyebrow"><a href="/blog/">The log</a> · 13 December 2026</p>
+<h1>Three plans reached the builder before the work they depended on had landed</h1>
+<p class="post-lede">The day fixed the dependency gate, the weakened-test drift check, the Greptile silence call and the commit step's deletions; one fix is still held after its CI check refused it again.</p>
+</header>
+<h2>Parts built before their predecessors</h2>
+<p>An After: line in a brief with text after the issue list never held the job, so three plans reached the builder on a base missing the work they depended on</p>
+<p>A dependency gate that misreads its line lets work through as if it had no dependency</p>
+<p>The gate reads an After: line with trailing text, and director rulings now set the dependency the gate checks</p>
+<h2>A weakened test treated as approved</h2>
+<p>The drift check treated a weakened test as already approved whenever the plan had any earlier ruling, even one that answered a different refusal</p>
+<p>A ruling covers only the refusal it answered</p>
+<p>The check counts a ruling only when it answered a weakened-test refusal</p>
+<h2>Greptile called silent too early</h2>
+<p>The ready gate called Greptile silent without waiting for a review of the current head</p>
+<p>Old silence from a reviewer says nothing about the commit in front of it</p>
+<p>The ready gate waits for a review of the current head before calling Greptile silent</p>
+<h2>Deleted files dropped at commit</h2>
+<p>The commit step dropped a staged path the hand-back listed under ## Deleted when it was not on the job's base, so one plan hit the same refusal seven times</p>
+<p>The same refusal seven times in a row points at the machine, not the build</p>
+<p>The commit step keeps the paths the hand-back lists as deleted</p>
+<h2>A held fix keeps failing CI</h2>
+<p>After a fix for repeated stops landed, the NaN fix was refused again at the CI check and held for the coo</p>
+<p>A red smoke step already failing before this fix keeps refusing a change that never touched it</p>
+<p>None yet: the plan is held for the coo while the ingest step stays red</p>
+</main>
+
+<div class="site-wrap"><footer class="site-footer">
+  <div>
+    <b>Work with us</b>
+    <p>If you maintain an open-source project that could use careful, reviewed contributions, write to michael@caliperforge.com. Every pull request is built by AI agents and signed off by Michael Moffett before it is posted. <a href="/ai-disclosure">How we work</a>.</p>
+  </div>
+  <ul>
+    <li>CaliperForge · Paris, France</li>
+    <li><a href="https://github.com/caliperforge" rel="me">Code on GitHub</a></li>
+    <li><a href="/blog/">The log</a></li>
+  </ul>
+</footer></div>
+
+</body>
+</html>
