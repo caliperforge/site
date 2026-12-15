@@ -11,12 +11,12 @@
     [
       "pre_review",
       "pass",
-      311529
+      315291
     ],
     [
       "pre_review",
       "refuse",
-      3239
+      3259
     ],
     [
       "review",
@@ -26,12 +26,12 @@
     [
       "review",
       "pass",
-      3474
+      3531
     ],
     [
       "review",
       "refuse",
-      483
+      486
     ],
     [
       "senior_review",
@@ -41,17 +41,17 @@
     [
       "senior_review",
       "pass",
-      3191
+      3247
     ],
     [
       "senior_review",
       "refuse",
-      165
+      168
     ],
     [
       "blind_review",
       "pass",
-      34
+      37
     ],
     [
       "blind_review",
@@ -61,12 +61,12 @@
     [
       "ready",
       "pass",
-      6291
+      6368
     ],
     [
       "ready",
       "refuse",
-      162
+      163
     ]
   ],
   "definition": "Every verdict at pre_review (the rails), review, senior_review, blind_review and ready, counted by outcome, in the order a job meets the gates.",
