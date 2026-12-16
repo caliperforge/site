@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One SDK fix exposed three machine gaps, and all three were fixed the same day</title>
+<meta name="description" content="The base64 signature fix ran into a diverged fork, a Go gate that found no module and an empty PR template section, and each fix landed before evening; a crashed review is now retried instead of refused.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/blog/post.css">
+</head>
+<body>
+
+<div class="site-wrap">
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/"><img src="/mark.svg" alt="">CaliperForge</a>
+    <div>
+      <a href="/work">Work</a>
+      <a href="/research">Research</a>
+      <a href="/astronomy">Astronomy</a>
+      <a href="/blog/" aria-current="page">Log</a>
+      <a href="/ai-disclosure">How we work</a>
+    </div>
+  </nav>
+</div>
+
+
+<main class="site-wrap post">
+  
+<header class="post-head">
+<p class="eyebrow"><a href="/blog/">The log</a> · 14 December 2026</p>
+<h1>One SDK fix exposed three machine gaps, and all three were fixed the same day</h1>
+<p class="post-lede">The base64 signature fix ran into a diverged fork, a Go gate that found no module and an empty PR template section, and each fix landed before evening; a crashed review is now retried instead of refused.</p>
+</header>
+<h2>A crashed review counted as a missing verdict</h2>
+<p>A review run that crashed with no verdict was recorded as a verdict-fence refusal, so the director had to step in on something a plain retry would have cleared</p>
+<p>A run that crashes is a different failure from an answer with no verdict, and treating it as a refusal wastes a director stop</p>
+<p>A review run that exits non-zero with no verdict is retried once at the same step</p>
+<h2>A diverged fork main stopped the rails</h2>
+<p>Step 3 rails threw because the fork's main had drifted from the upstream base, and neither the builder nor the fixer could clear that</p>
+<p>If the fork's main has drifted from the base, the rails have to sync it or diff against the base, not throw</p>
+<p>The rails sync the fork's main to the base before they run</p>
+<h2>The gate found no Go module</h2>
+<p>Senior review rightly refused changed Go files that no gate had run on, because the repo keeps every go.mod below the root</p>
+<p>A gate that looks only at the root passes over code it was meant to check, and the builder can't fix that by changing code</p>
+<p>The gate runs go build, go test -race, gofmt and go vet in whichever module holds each changed file</p>
+<h2>A joined plan's PR body left a template section empty</h2>
+<p>The ready step refused a PR body whose Linked issue section was empty, because a joined plan has no ticket to link, and a rebuild changed nothing</p>
+<p>A template section the builder has no input for is a machine gap, so another build won't fill it</p>
+<p>The PR body for a joined plan fills in the Linked issue section</p>
+<h2>Write paths take one path per bullet</h2>
+<p>A bullet in the issue listed several case files at once, the seat could write only the first, and the third path was refused</p>
+<p>One bullet in an issue's file list grants one path, however many it names</p>
+<p>None in the machine yet: the director rewrote the bullets as one path each by hand</p>
+</main>
+
+<div class="site-wrap"><footer class="site-footer">
+  <div>
+    <b>Work with us</b>
+    <p>If you maintain an open-source project that could use careful, reviewed contributions, write to michael@caliperforge.com. Every pull request is built by AI agents and signed off by Michael Moffett before it is posted. <a href="/ai-disclosure">How we work</a>.</p>
+  </div>
+  <ul>
+    <li>CaliperForge · Paris, France</li>
+    <li><a href="https://github.com/caliperforge" rel="me">Code on GitHub</a></li>
+    <li><a href="/blog/">The log</a></li>
+  </ul>
+</footer></div>
+
+</body>
+</html>
