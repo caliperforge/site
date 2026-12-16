@@ -453,6 +453,17 @@
       "2026-12-14",
       null,
       "Framework-agnostic Solana transaction signing with multiple backends. Unified trait interface, async-first design, and feature-gated compilation for minimal dependencies."
+    ],
+    [
+      "solana-foundation/solana-keychain",
+      398,
+      "fix: decode provider base64 signatures canonically in Go, Python and TypeScript",
+      "https://github.com/solana-foundation/solana-keychain/pull/398",
+      "approved",
+      "2026-12-15",
+      null,
+      null,
+      "Framework-agnostic Solana transaction signing with multiple backends. Unified trait interface, async-first design, and feature-gated compilation for minimal dependencies."
     ]
   ],
   "definition": "Every pull request we opened outside caliperforge, from GitHub search, one row each: its repository, number, title and link, its state (merged, closed, approved when open with an approving review, else open), the UTC days it was opened and merged, the field of its repository, and the description the repository gives on GitHub.",
