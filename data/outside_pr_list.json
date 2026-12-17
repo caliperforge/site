@@ -459,9 +459,9 @@
       398,
       "fix: decode provider base64 signatures canonically in Go, Python and TypeScript",
       "https://github.com/solana-foundation/solana-keychain/pull/398",
-      "approved",
+      "merged",
       "2026-12-15",
-      null,
+      "2026-12-16",
       null,
       "Framework-agnostic Solana transaction signing with multiple backends. Unified trait interface, async-first design, and feature-gated compilation for minimal dependencies."
     ]
