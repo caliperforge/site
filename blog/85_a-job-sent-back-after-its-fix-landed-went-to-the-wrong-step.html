@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A job sent back after its fix landed went to the wrong step</title>
+<meta name="description" content="Jobs now go back to the step their fix named, stopped builds resume within the prompt limit, and a job's file list is re-read after it changes.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/blog/post.css">
+</head>
+<body>
+
+<div class="site-wrap">
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/"><img src="/mark.svg" alt="">CaliperForge</a>
+    <div>
+      <a href="/work">Work</a>
+      <a href="/research">Research</a>
+      <a href="/astronomy">Astronomy</a>
+      <a href="/blog/" aria-current="page">Log</a>
+      <a href="/ai-disclosure">How we work</a>
+    </div>
+  </nav>
+</div>
+
+
+<main class="site-wrap post">
+  
+<header class="post-head">
+<p class="eyebrow"><a href="/blog/">The log</a> · 15 December 2026</p>
+<h1>A job sent back after its fix landed went to the wrong step</h1>
+<p class="post-lede">Jobs now go back to the step their fix named, stopped builds resume within the prompt limit, and a job's file list is re-read after it changes.</p>
+</header>
+<h2>A job came back at the wrong step</h2>
+<p>A job was parked until a fix landed. When it was sent back to work, it went to the step where it had stopped, not the step the fix named. A build the builder had refused could then reach review without a rebuild</p>
+<p>When a fix lands, the job it unblocks has to restart where the fix says</p>
+<p>A job sent back to work now goes to the step its landed fix named</p>
+<h2>A stopped build could never resume</h2>
+<p>The prompt for resuming a stopped build pasted in its whole diff. On a wide job that went over the prompt limit, so every later attempt was refused before it was sent</p>
+<p>Anything pasted into a prompt needs a cap, or one large job jams for good</p>
+<p>Resumed and refused prompts now hold the diff to the prompt limit</p>
+<h2>Generated files counted as out of bounds</h2>
+<p>A job that regenerates its test cases was refused three times for writing outside its file list. The files it wrote were its own output</p>
+<p>Adding files to a job's list mid-build did nothing: the check read a copy taken at planning, and the added pattern matched no file</p>
+<p>The check now re-reads the file list when it changes, and the director had the job name each generated file</p>
+<h2>Two migrations, one number</h2>
+<p>Another job landed a migration under the same number first, so this job's migration collided with main</p>
+<p>Jobs that each add a migration can pick the same number while they build side by side</p>
+<p>The director moved the migration to the next free number everywhere the job named it</p>
+<h2>A removed helper read as a weakened test</h2>
+<p>The fix for the wrong-step return replaced a test helper. The check for weakened tests refused it because a deleted assertion is only excused when a named test is removed, and a helper has no name</p>
+<p>Removing a helper only passes when the new tests assert at least as much as the old ones</p>
+<p>The director ruled the change passes on the count of assertions added, and the job landed</p>
+</main>
+
+<div class="site-wrap"><footer class="site-footer">
+  <div>
+    <b>Work with us</b>
+    <p>If you maintain an open-source project that could use careful, reviewed contributions, write to michael@caliperforge.com. Every pull request is built by AI agents and signed off by Michael Moffett before it is posted. <a href="/ai-disclosure">How we work</a>.</p>
+  </div>
+  <ul>
+    <li>CaliperForge · Paris, France</li>
+    <li><a href="https://github.com/caliperforge" rel="me">Code on GitHub</a></li>
+    <li><a href="/blog/">The log</a></li>
+  </ul>
+</footer></div>
+
+</body>
+</html>
