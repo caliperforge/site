@@ -9,23 +9,23 @@
   "rows": [
     [
       "typescript_specialist",
-      5961
+      6001
     ],
     [
       "brief_writer",
-      5101
+      5138
     ],
     [
       "senior_review",
-      3582
+      3610
     ],
     [
       "director",
-      2963
+      2996
     ],
     [
       "code_quality",
-      1770
+      1782
     ],
     [
       "measurer",
@@ -37,11 +37,11 @@
     ],
     [
       "fixer",
-      380
+      386
     ],
     [
       "rust_specialist",
-      303
+      313
     ],
     [
       "swift_specialist",
@@ -49,11 +49,11 @@
     ],
     [
       "writer",
-      281
+      285
     ],
     [
       "text_review",
-      264
+      268
     ],
     [
       "researcher",
@@ -88,12 +88,12 @@
       81
     ],
     [
-      "fizz_generator",
-      70
+      "blind_review",
+      73
     ],
     [
-      "blind_review",
-      68
+      "fizz_generator",
+      70
     ],
     [
       "coo_lite",
@@ -101,7 +101,7 @@
     ],
     [
       "outside_specialist",
-      44
+      54
     ],
     [
       "design_lead",

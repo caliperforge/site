@@ -824,12 +824,21 @@
     ],
     [
       "2026-12-17",
-      39,
-      716996,
-      7126741,
-      1244307,
-      188405,
-      9276449
+      190,
+      4135974,
+      73852131,
+      9001882,
+      1306227,
+      88296214
+    ],
+    [
+      "2026-12-18",
+      38,
+      973950,
+      20304128,
+      2104069,
+      222873,
+      23605020
     ]
   ],
   "definition": "Every agent run, by the UTC day it was recorded, from the first run's day to today. input is input_tokens less cache_write_tokens, since input_tokens counts cache writes; cache_read, cache_write and output are their own columns; total is input_tokens + cache_read_tokens + output_tokens, the sum of the four.",
