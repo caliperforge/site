@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jobs stalled on a base that never moved and file lists that left files out</title>
+<meta name="description" content="Rulings could not move a job off a stale base, a deletion would not fit the file cap even after two fixes, and outages on the API and GitHub were refused as if they were verdicts.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/blog/post.css">
+</head>
+<body>
+
+<div class="site-wrap">
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/"><img src="/mark.svg" alt="">CaliperForge</a>
+    <div>
+      <a href="/work">Work</a>
+      <a href="/research">Research</a>
+      <a href="/astronomy">Astronomy</a>
+      <a href="/blog/" aria-current="page">Log</a>
+      <a href="/ai-disclosure">How we work</a>
+    </div>
+  </nav>
+</div>
+
+
+<main class="site-wrap post">
+  
+<header class="post-head">
+<p class="eyebrow"><a href="/blog/">The log</a> · 17 December 2026</p>
+<h1>Jobs stalled on a base that never moved and file lists that left files out</h1>
+<p class="post-lede">Rulings could not move a job off a stale base, a deletion would not fit the file cap even after two fixes, and outages on the API and GitHub were refused as if they were verdicts.</p>
+</header>
+<h2>A ruled base that never moved</h2>
+<p>A job kept building on a stale main after its ticket named a different upstream branch, and the first step was refused five times</p>
+<p>A ruling that names a new base changes nothing until the machine moves the checkout and the recorded base commit to it</p>
+<p>A job's Base: line now re-fetches the checkout and updates the recorded base commit; the version that reads the branch from the parent ticket is still refused</p>
+<h2>A stale seed blocked the fork push</h2>
+<p>After a ruling moved a job's base, its fork branch still held the old seed with no work on it, and every push of the new seed was refused as non-fast-forward</p>
+<p>A seed with nothing built on it can be replaced and does not need to be preserved</p>
+<p>The seed push now force-pushes over a stale seed when no part has landed, and skips the push when the branch tip already equals the base</p>
+<h2>A deletion too wide for the file cap</h2>
+<p>A job deleting a template and every module only it reads could not split, and it was refused again after deleted files stopped counting toward the five-file cap</p>
+<p>A fix landed for a refusal proves nothing until the refused job runs clean on it</p>
+<p>Deleted files no longer count toward the cap and the director can waive the too-wide-brief check with a reason; the job is still held</p>
+<h2>File lists that left out required files</h2>
+<p>Two tickets required case files and a lockfile that their file lists omitted, so the check that a build touches only listed files refused them</p>
+<p>A ticket's file list has to name every file its deliverables require</p>
+<p>The director seat added the missing files to each ticket, one job at a time</p>
+<h2>Outages refused as verdicts</h2>
+<p>Review runs that never reached the API exited with no reply, and a ticket close hit a one-time GitHub server error</p>
+<p>A failed call to the API or to GitHub is an outage, not a verdict on the work</p>
+<p>The director sent each step back to rerun unchanged: the review after the API outage, the ticket close after the GitHub server error, and a PR open after GitHub was unreachable</p>
+</main>
+
+<div class="site-wrap"><footer class="site-footer">
+  <div>
+    <b>Work with us</b>
+    <p>If you maintain an open-source project that could use careful, reviewed contributions, write to michael@caliperforge.com. Every pull request is built by AI agents and signed off by Michael Moffett before it is posted. <a href="/ai-disclosure">How we work</a>.</p>
+  </div>
+  <ul>
+    <li>CaliperForge · Paris, France</li>
+    <li><a href="https://github.com/caliperforge" rel="me">Code on GitHub</a></li>
+    <li><a href="/blog/">The log</a></li>
+  </ul>
+</footer></div>
+
+</body>
+</html>
