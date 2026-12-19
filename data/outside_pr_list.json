@@ -287,7 +287,7 @@
       "2026-10-12",
       null,
       null,
-      "CLI for Agentic payments (x402, MPP, AP2)."
+      "Building blocks (CLI + MCP) for Agentic payments (x402, MPP)."
     ],
     [
       "solana-foundation/pay",
@@ -298,7 +298,7 @@
       "2026-10-12",
       null,
       null,
-      "CLI for Agentic payments (x402, MPP, AP2)."
+      "Building blocks (CLI + MCP) for Agentic payments (x402, MPP)."
     ],
     [
       "astrolabsoftware/fink-object-api",
@@ -462,6 +462,17 @@
       "merged",
       "2026-12-15",
       "2026-12-16",
+      null,
+      "Framework-agnostic Solana transaction signing with multiple backends. Unified trait interface, async-first design, and feature-gated compilation for minimal dependencies."
+    ],
+    [
+      "solana-foundation/solana-keychain",
+      408,
+      "feat(ts): add AWS KMS and GCP KMS ML-DSA-44 PQC signers",
+      "https://github.com/solana-foundation/solana-keychain/pull/408",
+      "open",
+      "2026-12-18",
+      null,
       null,
       "Framework-agnostic Solana transaction signing with multiple backends. Unified trait interface, async-first design, and feature-gated compilation for minimal dependencies."
     ]
