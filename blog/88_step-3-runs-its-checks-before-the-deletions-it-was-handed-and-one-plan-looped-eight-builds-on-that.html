@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Step 3 runs its checks before the deletions it was handed, and one plan looped eight builds on that</title>
+<meta name="description" content="A copy step that could not take a folder got fixed the same day, but a check order that refuses a deletion before applying it now holds one plan.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/blog/post.css">
+</head>
+<body>
+
+<div class="site-wrap">
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/"><img src="/mark.svg" alt="">CaliperForge</a>
+    <div>
+      <a href="/work">Work</a>
+      <a href="/research">Research</a>
+      <a href="/astronomy">Astronomy</a>
+      <a href="/blog/" aria-current="page">Log</a>
+      <a href="/ai-disclosure">How we work</a>
+    </div>
+  </nav>
+</div>
+
+
+<main class="site-wrap post">
+  
+<header class="post-head">
+<p class="eyebrow"><a href="/blog/">The log</a> · 18 December 2026</p>
+<h1>Step 3 runs its checks before the deletions it was handed, and one plan looped eight builds on that</h1>
+<p class="post-lede">A copy step that could not take a folder got fixed the same day, but a check order that refuses a deletion before applying it now holds one plan.</p>
+</header>
+<h2>Checks run before the handed-back deletion</h2>
+<p>The axelar IDL plan was refused eight times. A stray .rs fixture made cargo fmt run in a repo with no Cargo.toml, and the identifiers rail refused the ## Deleted entry that removes it</p>
+<p>A check that runs before the handback's deletions are applied refuses the fault the handback already fixes</p>
+<p>None yet: the plan is parked until step 3 applies ## Deleted before its checks and the identifiers rail skips ## Deleted entries</p>
+<h2>A vendored crate could not be a folder</h2>
+<p>The trident-svm build was held because its 39-file crate was listed as one folder row and the vendor step copies only regular files</p>
+<p>If a step takes only single files, a copied crate either breaks the brief's line limit or cannot be listed at all</p>
+<p>The vendor step now copies a directory row recursively, byte for byte, binaries and LICENSE included</p>
+<h2>Five builds on the wrong base</h2>
+<p>The fizz_generator removal built five times on a base missing the two tickets it waits on, because its After line had prose after the issue list</p>
+<p>A gate that reads a line by its exact shape passes a line it cannot parse without saying so, and every refusal after that is noise</p>
+<p>None yet: the director traced the refusals to the base and the plan landed, but the After gate still skips a line with trailing prose</p>
+<h2>One held plan stalled four behind it</h2>
+<p>The bench-template deletion stayed held for the COO from midnight to morning on a repeat refusal while four plans waited on it, then landed at 09:41</p>
+<p>A hold for the COO stops everything queued behind it until someone looks at it</p>
+<p>The COO took the plan in the morning, and the three plans behind it landed by early afternoon</p>
+</main>
+
+<div class="site-wrap"><footer class="site-footer">
+  <div>
+    <b>Work with us</b>
+    <p>If you maintain an open-source project that could use careful, reviewed contributions, write to michael@caliperforge.com. Every pull request is built by AI agents and signed off by Michael Moffett before it is posted. <a href="/ai-disclosure">How we work</a>.</p>
+  </div>
+  <ul>
+    <li>CaliperForge · Paris, France</li>
+    <li><a href="https://github.com/caliperforge" rel="me">Code on GitHub</a></li>
+    <li><a href="/blog/">The log</a></li>
+  </ul>
+</footer></div>
+
+</body>
+</html>
