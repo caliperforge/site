@@ -9,19 +9,19 @@
   "rows": [
     [
       "typescript_specialist",
-      6088
+      6128
     ],
     [
       "brief_writer",
-      5168
+      5175
     ],
     [
       "senior_review",
-      3637
+      3647
     ],
     [
       "director",
-      3019
+      3031
     ],
     [
       "code_quality",
@@ -37,23 +37,23 @@
     ],
     [
       "fixer",
-      389
+      390
     ],
     [
       "rust_specialist",
       313
     ],
     [
+      "writer",
+      289
+    ],
+    [
       "swift_specialist",
       286
     ],
     [
-      "writer",
-      286
-    ],
-    [
       "text_review",
-      269
+      272
     ],
     [
       "researcher",
