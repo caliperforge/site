@@ -20,7 +20,7 @@ function load(available) {
       if (!available.includes(name)) return { ok: false, json: async () => ({}) };
       return { ok: true, json: async () => (FROZEN.includes(name) ? fixture(name) : data(name)) };
     },
-    document: { querySelector: (sel) => plots[sel.match(/data-panel="(\w+)"/)[1]] },
+    document: { querySelector: (sel) => plots[sel.match(/data-panel="(\w+)"/)[1]], querySelectorAll: () => [] },
   });
   for (const file of ['site-data.js', 'charts.js', 'research.js']) vm.runInContext(source(file), ctx);
   return plots;
