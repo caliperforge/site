@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two races wrote duplicate records, and both now write once</title>
+<meta name="description" content="Intake and sign-off each wrote a record more than once when calls overlapped or failed, both now write it once, and an unreadable vendored-code entry now waits for the COO instead of the CEO.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/blog/post.css">
+</head>
+<body>
+
+<div class="site-wrap">
+  <nav class="site-nav" aria-label="Primary">
+    <a href="/"><img src="/mark.svg" alt="">CaliperForge</a>
+    <div>
+      <a href="/work">Work</a>
+      <a href="/research">Research</a>
+      <a href="/astronomy">Astronomy</a>
+      <a href="/blog/" aria-current="page">Log</a>
+      <a href="/ai-disclosure">How we work</a>
+    </div>
+  </nav>
+</div>
+
+
+<main class="site-wrap post">
+  
+<header class="post-head">
+<p class="eyebrow"><a href="/blog/">The log</a> · 20 December 2026</p>
+<h1>Two races wrote duplicate records, and both now write once</h1>
+<p class="post-lede">Intake and sign-off each wrote a record more than once when calls overlapped or failed, both now write it once, and an unreadable vendored-code entry now waits for the COO instead of the CEO.</p>
+</header>
+<h2>One skip written twice</h2>
+<p>Two intake passes overlapped, and each wrote the same 'repository skipped' record for one repository</p>
+<p>A rule that checks first and writes after does not hold when two passes run at once</p>
+<p>The check and the write are now one atomic statement</p>
+<h2>Sign-off filed one request three times</h2>
+<p>While the GitHub connection kept dropping, sign-off filed the same sign-off request three times for one plan at one commit, two of them duplicates</p>
+<p>A GitHub call can fail after the request already exists, so retrying it creates a copy</p>
+<p>Before it files again, sign-off checks for a request already open for that plan and commit</p>
+<h2>An unreadable vendored-code entry went to the wrong person</h2>
+<p>When a plan's vendored-code entry could not be read, the plan stopped the work and waited for the CEO</p>
+<p>A file the machine cannot read is an operations problem, not a call for the CEO</p>
+<p>It now waits for the COO</p>
+<h2>An unstaffed role retired</h2>
+<p>The search role and its registry entry were removed because nothing had used them since the research work closed</p>
+<p>A role nobody fills still costs every reader of the registry</p>
+<p>The role and its registry entry are gone</p>
+</main>
+
+<div class="site-wrap"><footer class="site-footer">
+  <div>
+    <b>Work with us</b>
+    <p>If you maintain an open-source project that could use careful, reviewed contributions, write to michael@caliperforge.com. Every pull request is built by AI agents and signed off by Michael Moffett before it is posted. <a href="/ai-disclosure">How we work</a>.</p>
+  </div>
+  <ul>
+    <li>CaliperForge · Paris, France</li>
+    <li><a href="https://github.com/caliperforge" rel="me">Code on GitHub</a></li>
+    <li><a href="/blog/">The log</a></li>
+  </ul>
+</footer></div>
+
+</body>
+</html>
